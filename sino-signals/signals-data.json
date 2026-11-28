@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-11-28",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-28-tencent-3d-production-workflows",
+    "day_number": 295,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "impact_score": 3,
+    "title_en": "Tencent Connects Generated 3D Assets to Game and Film Workflows",
+    "title_cn": "腾讯将生成式三维资产接入游戏与影视工作流",
+    "source_url": "https://www.ithome.com/1/033/282.htm",
+    "source_name": "IT Home",
+    "tags": [
+      "3D assets",
+      "creative workflows",
+      "production integration"
+    ],
+    "industry_lens": "entertainment",
+    "body": {
+      "signal": "IT Home reported Tencent’s November 27 release of Hy3D 3.6, available through Token Hub and integrated into its LAP game-asset and WorkRally filmmaking platforms. It generates geometry and material maps for further editing.",
+      "china_scale": "Tencent combines model access with specialist creative products. Its own product page documents modular processing and export formats that connect generated assets with existing production tools.",
+      "global_impact": "For studios elsewhere, the organisational question is who accepts an asset into production and owns the revisions. Product availability does not establish independent savings, consistent artistic quality or clearance of reference-image rights.",
+      "monday_morning": "Thinking futureback about this signal, what must change between concept artists, technical artists and production leads before generated assets become dependable shared work? If platform defaults set the workflow, who retains creative authority and whose skills are excluded?",
+      "related_notes": ""
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "signal_strength": "weak",
+    "strength_emoji": "🟡",
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-28-cauc-passenger-service-robot",
+    "day_number": 294,
+    "category": "Robotics & Embodied AI",
+    "category_emoji": "🤖",
+    "impact_score": 2,
+    "title_en": "Civil Aviation University Seeks a Robot for Passenger-Service Research",
+    "title_cn": "中国民航大学采购机器人研究旅客服务",
+    "source_url": "https://www.cauc.edu.cn/zbcgzx/info/1181/8289.htm",
+    "source_name": "Civil Aviation University of China",
+    "tags": [
+      "passenger services",
+      "robot procurement",
+      "research infrastructure"
+    ],
+    "industry_lens": "automotive",
+    "body": {
+      "signal": "A November 23 procurement notice seeks one humanoid robot for research into AI applications in civil-aviation passenger services, with a RMB70,000 ceiling. Bids were due November 26; the notice does not establish an award or airport deployment.",
+      "china_scale": "The university bundles hardware with development interfaces, simulation assets, training and technical support. Its specification makes access to the robot’s controls part of what the supplier must deliver.",
+      "global_impact": "The concrete industry application is passenger-service research, rather than a general robotics demonstration. For airport operators, the procurement suggests examining whether researchers can test and modify behaviour before any public trial.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to connect a robot experiment with passenger-service ownership? Who defines acceptable behaviour and accessible alternatives, and who can change the system if travellers cannot use it?",
+      "related_notes": ""
+    }
+  },
+  {
     "id": "2026-11-27-ccfa-retail-ai-integration",
     "date": "2026-11-27",
     "day_number": 293,
