@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-11-29",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-29-tongji-shared-learning-agents",
+    "day_number": 297,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "education",
+    "title_en": "Tongji Connects Learning Agents With Teacher Training Across Disciplines",
+    "title_cn": "同济将学习智能体与跨学科教师培训相结合",
+    "source_url": "https://hudong.moe.gov.cn/jyb_sjzl/s3165/202611/t20261127_1459711.html",
+    "source_name": "Ministry of Education of China",
+    "tags": [
+      "learning agents",
+      "teacher development",
+      "institutional integration"
+    ],
+    "body": {
+      "signal": "A November 27 Ministry of Education briefing describes Tongji University’s shared education platform, knowledge graphs covering 12 disciplinary groups and 67 agents for applications including case generation and explanations. It reports teacher AI literacy standards and a differentiated training system.",
+      "china_scale": "The university connects discipline-specific learning support with institutional infrastructure and teacher development. The ministry reports more than 30,000 training participations, not necessarily unique people.",
+      "global_impact": "For university leaders elsewhere, the relevant choice is how shared tools and staff capability develop together. This institutional account provides no independent comparison of learning outcomes or agent accuracy.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to give departments shared infrastructure while preserving teachers’ authority to question its recommendations? Which workload and assessment rules must change, and which students lose agency if automated guidance becomes the default?",
+      "related_notes": ""
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-29-bilibili-ai-account-consultation",
+    "day_number": 296,
+    "category": "Platforms & Social",
+    "category_emoji": "🌐",
+    "industry_lens": "entertainment",
+    "title_en": "Bilibili Seeks User Input on AI Accounts in Human Conversations",
+    "title_cn": "哔哩哔哩征询用户对AI账号参与社区交流的意见",
+    "source_url": "https://www.ithome.com/1/030/702.htm",
+    "source_name": "IT Home",
+    "tags": [
+      "community governance",
+      "AI accounts",
+      "user agency"
+    ],
+    "body": {
+      "signal": "IT Home’s November 22 report describes Bilibili’s November 20 consultation on AI agent accounts. The platform’s community account asked users to identify AI accounts visibly and limit posting frequency while collecting feedback for further governance.",
+      "china_scale": "The consultation takes place within an existing video community where automated accounts can publish and interact. It treats account identity and participation frequency as community-design questions.",
+      "global_impact": "Entertainment platforms elsewhere face a distinction between generating content and permitting automated participation. The report documents a consultation and requests, not a completed enforcement regime or measured reduction in disruption.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to give audiences meaningful control over automated replies? Which engagement incentives must change, and whose voice is crowded out if platforms reward activity without distinguishing human participation?",
+      "related_notes": ""
+    }
+  },
+  {
     "date": "2026-11-28",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
