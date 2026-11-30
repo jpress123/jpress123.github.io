@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-11-30",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-30-shenzhen-medical-review-procurement",
+    "day_number": 299,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "industry_lens": "pharma",
+    "title_en": "Shenzhen Plans AI Screening With Human Review of Medical Claims",
+    "title_cn": "深圳拟采购AI医保筛查与人工复核服务",
+    "source_url": "https://hsa.sz.gov.cn/xwzx/zfcg/content/post_13050968.html",
+    "source_name": "Shenzhen Healthcare Security Bureau",
+    "tags": [
+      "medical claims",
+      "human review",
+      "procurement"
+    ],
+    "body": {
+      "signal": "An active November 3 procurement-intent notice plans a December purchase combining rules, knowledge graphs and large models to examine medical records and prescriptions, with suspicious cases referred for human review. Its indicative budget is RMB3 million; no award or deployment is established.",
+      "china_scale": "The proposed workflow connects clinical information with medical-insurance oversight in Shenzhen. The important organisational boundary is between generating a suspicion and deciding what it warrants.",
+      "global_impact": "Healthcare purchasers elsewhere can use this design question when specifying AI contracts: who investigates alerts, corrects errors and protects access to care? Procurement intent is evidence of demand, not evidence of effectiveness.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to fund reviewers and appeals alongside detection software? Which procurement incentives must change, and whose access to care is put at risk if an automated suspicion becomes an unquestioned decision?",
+      "related_notes": "Notice remains active through December 2. Included for the approaching procurement window, not presented as a November 30 announcement."
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-11-30-ant-consumer-finance-mediation",
+    "day_number": 298,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "financial services",
+    "title_en": "Ant Consumer Finance Integrates Agents Into Human Dispute Mediation",
+    "title_cn": "蚂蚁消金将多智能体融入人工纠纷调解",
+    "source_url": "https://ge.cri.cn/20261127/5de3af19-616e-4811-ad88-bba30698e543.html",
+    "source_name": "CRI Online",
+    "tags": [
+      "consumer protection",
+      "AI agents",
+      "dispute mediation"
+    ],
+    "body": {
+      "signal": "CRI Online’s November 27 report describes Ant Consumer Finance agents supporting mediators with user insight, legal retrieval, resolution recommendations and communication. The mediation operation dates to 2024; this is recent reporting on an existing practice, not a new launch.",
+      "china_scale": "The reported arrangement embeds specialised assistance in a consumer-lending dispute workflow. Human mediation remains the stated destination of the agents’ work.",
+      "global_impact": "For lenders elsewhere, integration raises questions about whose interests shape recommendations and whether customers can challenge them. The company-based account does not independently establish fairness or better outcomes; promotional efficiency claims are not adopted here.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to give mediators authority to reject an agent’s recommendation? Which incentives must change so settlement speed does not displace fairness, and who retains agency when the lender also supplies the tools?",
+      "related_notes": "Secondary reporting, with company statements; no claim of independent outcome validation."
+    }
+  },
+  {
     "date": "2026-11-29",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
