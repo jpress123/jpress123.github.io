@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-01",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-01-meituan-merchant-workbench",
+    "day_number": 301,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "consumer",
+    "title_en": "Meituan Embeds AI Assistance in Merchants’ Daily Operations",
+    "title_cn": "美团将AI助手嵌入商家日常经营",
+    "source_url": "https://cj.sina.com.cn/articles/view/5115326071/130e5ae770200356lh",
+    "source_name": "Gelonghui via Sina Finance",
+    "tags": [
+      "merchant operations",
+      "AI agents",
+      "platform dependence"
+    ],
+    "body": {
+      "signal": "Gelonghui’s November 27 earnings-call report describes Meituan’s CatPaw workbench diagnosing business problems, supporting decisions and automating tasks. Meituan says it has served more than two million merchants; the report does not establish active usage, payment or independently measured business gains.",
+      "china_scale": "The reported design combines AI with the platform’s merchant data and operating experience. Distribution through an existing commercial relationship gives assistance a route into everyday work.",
+      "global_impact": "For retailers and platforms elsewhere, the organisational question is who sets the objective when the same intermediary supplies customers and operational advice. Reach alone cannot show whether merchants retain useful control or earn more.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to let merchants inspect, reject and reverse an agent’s actions? Which platform incentives must change, and who sets the terms of small-business decisions if owners cannot question their adviser?",
+      "related_notes": "Secondary reporting of company statements, corroborated by MyDrivers. Official Meituan release was found but full-page retrieval timed out twice."
+    }
+  },
+  {
+    "date": "2026-12-01",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-01-school-ai-literacy-framework",
+    "day_number": 300,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "industry_lens": "education",
+    "title_en": "China Connects School AI Literacy With Assessment and Teacher Training",
+    "title_cn": "中国将中小学AI素养与评价及教师培训衔接",
+    "source_url": "https://www.csdp.edu.cn/article/11049.html",
+    "source_name": "Ministry of Education School Planning, Construction and Development Center",
+    "tags": [
+      "AI literacy",
+      "assessment",
+      "teacher development"
+    ],
+    "body": {
+      "signal": "A Ministry of Education notice published November 30, signed November 17, directs local authorities to connect school AI literacy with curricula, resources, staffing and assessment. It encourages performance-based evaluation through tasks and human–AI collaboration, and includes AI literacy in teacher preparation and continuing training.",
+      "china_scale": "The notice assigns coordination to education authorities across teaching research, technology, equipment and supervision functions. Local adaptation is permitted within a shared implementation framework.",
+      "global_impact": "For school leaders elsewhere, the significant choice is to align what teachers teach, what students demonstrate and how staff are supported. A policy notice does not establish consistent implementation or improved learning outcomes.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to assess students’ judgement when they work with AI? Which examination and teacher-workload rules must change, and who is excluded if only well-resourced schools can make that judgement visible?",
+      "related_notes": "Official text republished by a Ministry of Education institution; publication date differs from signature date."
+    }
+  },
+  {
     "date": "2026-11-30",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
