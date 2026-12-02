@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-02",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-02-seed-audio-editable-tracks",
+    "day_number": 303,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "industry_lens": "entertainment",
+    "title_en": "ByteDance Gives Sound Editors Separate AI Tracks to Revise",
+    "title_cn": "字节跳动为声音编辑提供可修改的AI分轨",
+    "source_url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+    "source_name": "ByteDance Seed",
+    "tags": [
+      "audio production",
+      "creative control",
+      "workflow integration"
+    ],
+    "body": {
+      "signal": "ByteDance’s November 30 Seed Audio 1.5 release adds video references and separate audio tracks for professional production. The company says it is available through Dreamina; it acknowledges remaining sound leakage and instruction-following problems.",
+      "china_scale": "The release connects generation with existing creative distribution and editing needs. Its design lets production teams work on individual elements instead of accepting a complete mix.",
+      "global_impact": "For Western studios, editable output makes integration a question of authority and handoffs. Faster generation is not evidence of lower total production costs or better creative results.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to preserve the editor’s right to reject and revise generated sound? Which budgets, contracts and review practices must change, and who controls the story if producers treat the first output as final?",
+      "related_notes": "Primary company announcement, discovered through TechNode and followed to the linked original. Release date November 30; archived December 2. No independent production outcomes verified."
+    }
+  },
+  {
+    "date": "2026-12-02",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-02-linklogis-beedo-review",
+    "day_number": 302,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "financial services",
+    "title_en": "Linklogis Connects Bank AI Reviews With Original Evidence",
+    "title_cn": "联易融将银行AI审核与原始依据衔接",
+    "source_url": "https://www.hstong.com/news/hk/detail/26120110081927662",
+    "source_name": "Gelonghui via HSTong",
+    "tags": [
+      "document review",
+      "human judgement",
+      "bank operations"
+    ],
+    "body": {
+      "signal": "December 1 reporting describes Linklogis’s new beedo assistant for bank staff, including document review with links back to original evidence. Final credit and business decisions remain with professionals. The company’s own site confirms the December launch.",
+      "china_scale": "The product combines previously separate tasks in a shared work environment for banking roles. Existing institutional relationships offer a distribution route, without proving adoption of this new product.",
+      "global_impact": "The organisational choice is to integrate evidence checking with responsibility. Western banks can examine whether staff have the time and authority to challenge recommendations, rather than treating an assigned human approver as sufficient.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to make checking the evidence practical under workload pressure? Which performance targets must change, and whose judgement prevails if speed becomes the main measure of a successful review?",
+      "related_notes": "Secondary reporting of product claims; December launch corroborated at https://www.linklogis.com/cn/about/. No independent accuracy or time-saving results asserted."
+    }
+  },
+  {
     "date": "2026-12-01",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
