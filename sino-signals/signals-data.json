@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-03",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-03-urban-ai-bus-priority",
+    "day_number": 305,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "industry_lens": "automotive",
+    "title_en": "China Puts Bus Priority Into Its Urban AI Programme",
+    "title_cn": "中国将公交优先调度纳入城市AI行动",
+    "source_url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1202/20261202193631146753972_mobile.html",
+    "source_name": "National Data Administration, republishing MOHURD",
+    "tags": [
+      "public transport",
+      "data coordination",
+      "urban governance"
+    ],
+    "body": {
+      "signal": "Nine departments’ urban-AI opinion, 建办〔2026〕71号, published December 2, calls for traffic forecasting and bus-priority dispatch at scale. It connects transport data sharing with broader city-management platforms; this is a policy direction, not evidence of deployment or shorter journeys.",
+      "china_scale": "The programme links municipal departments through common data standards and coordination mechanisms. Its organisational choice is to integrate transport operations with shared urban infrastructure.",
+      "global_impact": "Western transport authorities can examine who defines priority when road users compete for time and space. A prediction system cannot decide the public value of a bus passenger’s time.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to make passenger access an explicit dispatch objective? Which departmental boundaries must change, and whose journeys are overlooked if suppliers set the optimisation targets?",
+      "related_notes": "Official primary text. Mobility is the specific application selected from a wider policy. No quantified environmental benefit asserted. Thursday climate lens yielded no sufficiently fresh qualifying candidate."
+    }
+  },
+  {
+    "date": "2026-12-03",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-03-seed-tts-voice-direction",
+    "day_number": 304,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "industry_lens": "entertainment",
+    "title_en": "ByteDance Embeds Voice Direction in Multilingual Content Production",
+    "title_cn": "字节跳动将声音导演控制融入多语种内容制作",
+    "source_url": "https://www.ithome.com/1/034/953.htm",
+    "source_name": "IT Home",
+    "tags": [
+      "voice production",
+      "localisation",
+      "creative control"
+    ],
+    "body": {
+      "signal": "IT Home’s December 1 report describes Seed TTS 3.0 entering creative applications including Jianying, with developer access through Volcano Engine. Official documentation lists text-based delivery controls, multilingual support and synthetic-content identification.",
+      "china_scale": "Distribution through existing creation tools gives the release a route into working production teams. Direction can be expressed alongside the script rather than only through a separate recording session.",
+      "global_impact": "For Western publishers and studios, voice reuse raises practical questions about performer consent, translation review and final creative approval. Availability does not establish artistic quality or lower total production cost.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to give performers and local-language editors meaningful approval over reused voices? Which contracts and budgets must change, and whose interpretation disappears if the first generated delivery becomes final?",
+      "related_notes": "Discovered through TechNode’s December 2 report and followed to its credited IT Home source dated December 1. Corroboration: https://docs.volcengine.com/docs/doubao-voice/model-list?lang=zh. Separate release from Seed Audio 1.5, already featured on LinkedIn December 2; not recommended as a consecutive LinkedIn lead."
+    }
+  },
+  {
     "date": "2026-12-02",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
