@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-04",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-04-byd-highway-l3-testing",
+    "day_number": 307,
+    "category": "Deep Tech & Research",
+    "category_emoji": "🔬",
+    "industry_lens": "automotive",
+    "impact_score": 3,
+    "title_en": "BYD Expands Highway Automation Testing to 120 Kilometres per Hour",
+    "title_cn": "比亚迪将高速自动驾驶路测拓展至时速120公里",
+    "source_url": "https://www.ithome.com/1/035/656.htm",
+    "source_name": "IT Home",
+    "tags": [
+      "road testing",
+      "conditional automation",
+      "driver handover"
+    ],
+    "body": {
+      "signal": "IT Home reports BYD’s December 2 announcement of permission for Level 3 road tests at up to 120 km/h, with multiple Denza N9 vehicles entering testing. This is a research fleet, not permission for consumer use or evidence of safety performance.",
+      "china_scale": "BYD describes an integrated development approach across chips, algorithms and vehicle architecture. The test programme brings those components together in a specific highway application.",
+      "global_impact": "Western mobility leaders should distinguish a test milestone from readiness for customers. Driver handover, operating limits and evidence review are design responsibilities alongside the driving software.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to make the handover to a human as rigorously designed as automated driving? Which engineering and customer-service boundaries must change, and who carries the burden if drivers cannot understand when the system needs them?",
+      "related_notes": "TechNode discovery dated December 3, followed to IT Home dated December 2. Secondary reporting of BYD's announcement; official poster link returned a placeholder, so no independently inspected permit or performance evidence claimed. Test authorisation, not commercial launch."
+    }
+  },
+  {
+    "date": "2026-12-04",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "content_type": "daily",
+    "related_signals": [],
+    "id": "2026-12-04-shenzhen-medical-ai-workflow-training",
+    "day_number": 306,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "pharma",
+    "impact_score": 2,
+    "title_en": "Shenzhen Connects Medical AI Training With Workflow Governance",
+    "title_cn": "深圳将医疗AI培训与工作流程治理衔接",
+    "source_url": "https://wjw.sz.gov.cn/wsnljs/zdtz/content/post_13082311.html",
+    "source_name": "Shenzhen Health Capacity Building and Continuing Education Center",
+    "tags": [
+      "workforce development",
+      "research workflows",
+      "AI governance"
+    ],
+    "body": {
+      "signal": "A November 26 official notice schedules practical medical AI training for December 3–4. Its syllabus connects research workflows, knowledge-source tracing, versioning and regression testing with organisational governance; the notice establishes the planned course, not attendance or results.",
+      "china_scale": "The municipal centre brings clinicians and medical researchers into one practical programme. Participants are asked to bring laptops, making the announced format hands-on rather than a product demonstration.",
+      "global_impact": "For Western healthcare organisations, AI capability includes the ability to inspect and maintain a workflow. Tool access alone does not establish who checks a change or traces an answer back to evidence.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to give clinical teams protected time to test and govern their AI workflows? Which training budgets and responsibilities must change, and who loses agency if only suppliers understand how the system operates?",
+      "related_notes": "Primary notice published November 26, signed November 12. Relevance today is its scheduled December 3–4 course, not a new announcement. Registration line calls December 1 Monday although it is Tuesday; preserve date uncertainty and make no completion claim. This is Health & Pharma workforce practice, not a new medical treatment."
+    }
+  },
+  {
     "date": "2026-12-03",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
