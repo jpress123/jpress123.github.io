@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-05-aiit-learning-process-platform",
+    "day_number": 309,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "industry_lens": "education",
+    "impact_score": 2,
+    "title_en": "Anhui Teachers Connect AI Hints With Evidence of Student Work",
+    "title_cn": "安徽教师将AI提示与学生学习过程证据相连接",
+    "source_url": "https://cse.aiit.edu.cn/info/190943",
+    "source_name": "Anhui Institute of Information Technology",
+    "tags": [
+      "learning design",
+      "process assessment",
+      "teacher agency"
+    ],
+    "body": {
+      "signal": "Anhui Institute of Information Technology’s December 4 report describes a December 2 demonstration of its experimental teaching platform. The institute says its September pilot covers eight classes, nearly 400 students and five courses, combining AI hints with records of the learning process.",
+      "china_scale": "The platform is developed within the teaching organisation, with teachers discussing how to assess reasoning and revisions. Wider use is planned for the next semester and September 2027; those extensions are not completed deployments.",
+      "global_impact": "Western educators can examine whether an assistant leaves enough evidence for teachers to evaluate understanding. Usage figures alone do not demonstrate improved learning, fair assessment or reduced workload.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to make students’ reasoning visible when AI assists their work? Which assessment and data-retention rules must change, and whose learning becomes invisible if institutions reward only finished answers?",
+      "related_notes": "Primary institutional report, not an independent evaluation. Source photographs show meeting participants and presenting teachers; they do not depict measured student outcomes."
+    },
+    "date": "2026-12-05",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "content_type": "daily",
+    "related_signals": []
+  },
+  {
+    "id": "2026-12-05-galbot-pharmacy-expansion",
+    "day_number": 308,
+    "category": "Robotics & Embodied AI",
+    "category_emoji": "🤖",
+    "industry_lens": "pharma",
+    "impact_score": 3,
+    "title_en": "Galbot Extends Pharmacy Robotics Beyond the First Licensed Store",
+    "title_cn": "银河通用将药房机器人拓展至首家持证门店之外",
+    "source_url": "https://www.ncsti.gov.cn/kjdt/xwjj/202612/t20261201_266736.html",
+    "source_name": "Science and Technology Daily via Beijing International Science and Technology Innovation Center",
+    "tags": [
+      "pharmacy operations",
+      "robotics",
+      "traceability"
+    ],
+    "body": {
+      "signal": "A December 1 Science and Technology Daily report quotes Galbot reporting more than 100 smart pharmacies across over 30 cities and over one million orders. These are company-reported operating figures, not independently audited results or a launch on December 5.",
+      "china_scale": "Haidian’s commerce bureau documented the first licensed store in March, including AI vision, traceability-code capture and expiry alerts. The relevant organisational choice connects physical handling with an existing regulated pharmacy workflow.",
+      "global_impact": "For Western pharmacy operators, overnight access raises questions about exception handling and professional responsibility. Order counts alone do not establish dispensing safety, patient benefit or profitability.",
+      "monday_morning": "Thinking futureback about this signal, what would it take to expand overnight access while keeping pharmacists able to intervene? Which staffing and service contracts must change, and who loses access if automation handles only straightforward orders?",
+      "related_notes": "Licensing context: https://open.beijing.gov.cn/html/haidian/gzdt/2026/3/1773632589808.html . The permit milestone dates to March, not this week."
+    },
+    "date": "2026-12-05",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "content_type": "daily",
+    "related_signals": []
+  },
+  {
     "date": "2026-12-04",
     "signal_strength": "emerging",
     "strength_emoji": "🟠",
