@@ -1,5 +1,34 @@
 [
   {
+    "id": "2026-12-07-psbc-board-ai-governance",
+    "date": "2026-12-07",
+    "day_number": 310,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Postal Savings Bank Assigns AI Governance to Board and Risk Committees",
+    "title_cn": "邮储银行将AI治理纳入董事会与风险委员会",
+    "source_url": "https://m.mpaypass.com.cn/news/202612/04092115.html",
+    "source_name": "Mobile Payment Network",
+    "tags": [
+      "board oversight",
+      "AI governance",
+      "bank operations"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "A December 4 Mobile Payment Network report, citing chairman Zheng Guoyu’s December 2 China Finance article, says Postal Savings Bank of China has assigned AI oversight to its board strategy committee and major AI risk matters to its executive risk committee. This is a reported governance arrangement, not a new December 7 product launch.",
+      "china_scale": "The report also describes turning frontline banking experience into shared tools after compliance review and privacy treatment. Linking operational knowledge with senior accountability offers an organisational approach to wider deployment; effectiveness remains unproven.",
+      "global_impact": "Western bank leaders can examine whether authority to expand an AI workflow is matched by authority to stop it. A committee structure alone does not establish better customer outcomes or effective oversight.",
+      "monday_morning": "Thinking futureback about this signal, what evidence would your board need to challenge an AI-assisted decision? Which incentives must change so staff can interrupt an unsafe workflow, and who retains agency if governance cannot keep pace with deployment?",
+      "related_notes": "Secondary reporting corroborated by Understanding Economics via Sina Finance, December 4: https://finance.sina.com.cn/cj/2026-12-04/doc-inkaxnvs9706922.shtml . The underlying China Finance article was not directly retrieved. Do not treat usage counts as audited benefits. Authentic imagery remains to be verified before any LinkedIn approval request."
+    }
+  },
+  {
     "id": "2026-12-05-aiit-learning-process-platform",
     "day_number": 309,
     "category": "Intelligent Production",
