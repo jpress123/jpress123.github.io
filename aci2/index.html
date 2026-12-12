@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACI² — Agentic Company Intelligence | Joseph Press</title>
+<meta name="description" content="Team advisory with Joseph Press on integrating AI into innovation strategy, work and organizational learning.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="ACI² — Agentic Company Intelligence">
+<meta property="og:description" content="Team advisory with Joseph Press on integrating AI into innovation strategy, work and organizational learning.">
+<meta property="og:image" content="https://www.josephpress.com/photo.jpg">
+<meta property="og:url" content="https://www.josephpress.com/aci2/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #1a1a2e;
+    --slate: #2e4057;
+    --medium: #4a5568;
+    --light: #718096;
+    --pale: #e2e8f0;
+    --bg: #fafafa;
+    --white: #ffffff;
+    --accent: #3182ce;
+    --warm: #f7f5f2;
+  }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--navy); background: var(--bg);
+    line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.92); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--pale); transition: box-shadow 0.3s;
+  }
+  nav.scrolled { box-shadow: 0 1px 8px rgba(0,0,0,0.06); }
+  .nav-inner {
+    max-width: 1100px; margin: 0 auto; padding: 0.9rem 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-left { display: flex; align-items: center; gap: 0.75rem; }
+  .nav-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600; font-size: 1.15rem; color: var(--navy);
+    text-decoration: none; letter-spacing: 0.02em;
+  }
+  .nav-linkedin {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 4px;
+    background: #0077b5; color: #fff; text-decoration: none;
+    transition: background 0.2s;
+  }
+  .nav-linkedin:hover { background: #005f8d; }
+  .nav-linkedin svg { width: 16px; height: 16px; fill: currentColor; }
+  .nav-right { display: flex; align-items: center; gap: 1.5rem; }
+  /* Tuck the language pill snug against the hamburger */
+  .lang-select + .hamburger { margin-left: -0.85rem; }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    text-decoration: none; color: var(--medium);
+    font-size: 0.85rem; font-weight: 500; letter-spacing: 0.03em; transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--navy); }
+
+  /* LANGUAGE SELECT — arrow indicator suppressed, width hugs content */
+  .lang-select {
+    appearance: none; -webkit-appearance: none; -moz-appearance: none;
+    background: var(--white); background-image: none;
+    color: var(--navy);
+    border: 1px solid var(--pale); border-radius: 20px;
+    padding: 0.32rem 0.85rem;
+    font-family: inherit; font-size: 0.8rem; font-weight: 600;
+    cursor: pointer; user-select: none;
+    width: auto; min-width: 0;
+    text-align: center; text-align-last: center;
+    transition: border-color 0.2s, background-color 0.2s;
+  }
+  .lang-select::-ms-expand { display: none; }
+  .lang-select:hover { border-color: var(--slate); }
+  .lang-select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(49,130,206,0.15); }
+
+  /* HERO */
+  .hero {
+    padding: 8rem 2rem 3rem;
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 320px;
+    grid-template-areas:
+      "roles    photo"
+      "affil    photo"
+      "title    photo"
+      "subtitle photo"
+      "ctas     photo";
+    column-gap: 4rem; row-gap: 0;
+    align-items: start;
+  }
+  .hero-roles { grid-area: roles; text-align: left; }
+  .hero-affil { grid-area: affil; text-align: left; }
+  .hero-title { grid-area: title; }
+  .hero-subtitle { grid-area: subtitle; }
+  .hero-ctas { grid-area: ctas; }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem; font-weight: 700; line-height: 1.15;
+    color: var(--navy); margin-bottom: 1rem;
+    text-align: left;
+  }
+  .hero .byline {
+    font-size: 0.88rem; color: var(--light); font-weight: 500;
+    letter-spacing: 0.02em; margin-bottom: 1.2rem;
+    text-align: left;
+  }
+  .hero .subtitle {
+    font-size: 1.05rem; color: var(--medium); line-height: 1.65;
+    margin-bottom: 2rem; max-width: 540px;
+  }
+  .affil-mobile { display: none; }
+  .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 0.75rem 1.8rem;
+    font-size: 0.87rem; font-weight: 600; letter-spacing: 0.03em;
+    border-radius: 6px; text-decoration: none; transition: all 0.2s;
+  }
+  .btn-primary { background: var(--navy); color: var(--white); border: 2px solid var(--navy); }
+  .btn-primary:hover { background: var(--slate); border-color: var(--slate); }
+  .btn-outline { background: transparent; color: var(--slate); border: 2px solid var(--pale); }
+  .btn-outline:hover { border-color: var(--slate); }
+  .hero-photo {
+    /* Portrait frame: stretches the full hero column, bottom aligns with the Let's Collaborate button */
+    grid-area: photo; align-self: stretch;
+    width: 320px; height: auto; min-height: 320px;
+    border-radius: 16px; overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    justify-self: end;
+  }
+  .hero-photo img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    transform: none;
+  }
+
+  /* LOGO BAR */
+  .logo-bar {
+    padding: 5rem 2rem;
+    background: var(--white);
+  }
+  .logo-bar-inner {
+    max-width: 1100px; margin: 0 auto;
+  }
+  .sector-cards {
+    display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.2rem;
+  }
+  .sector-card {
+    border: 1px solid var(--pale); border-radius: 10px;
+    padding: 1.4rem 1.2rem; text-align: center;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .sector-card:hover { border-color: #b0c4de; box-shadow: 0 4px 16px rgba(0,0,0,0.04); }
+  .sector-label {
+    font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--accent);
+    margin-bottom: 0.8rem;
+  }
+  .sector-names {
+    display: flex; flex-direction: column; gap: 0.3rem;
+  }
+  .sector-name {
+    font-size: 0.8rem; font-weight: 500; color: var(--medium);
+    line-height: 1.4;
+  }
+
+  /* SECTIONS */
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem; font-weight: 600; color: var(--navy);
+    margin-bottom: 1rem; line-height: 1.25;
+  }
+  .section-title.hero-size {
+    font-size: 2.8rem; font-weight: 700; line-height: 1.15;
+  }
+  .section-intro {
+    font-size: 1.02rem; color: var(--medium); max-width: 680px;
+    margin-bottom: 3rem; line-height: 1.7;
+  }
+  /* AI for Impact heading + intro span the full content width on desktop */
+  .domains-section .section-title,
+  .domains-section .section-intro { max-width: none; }
+  /* About Me intro with the Chartwell button to its right */
+  .about-intro-row { display: flex; align-items: center; gap: 2rem; margin-bottom: 3rem; }
+  .about-intro-text { flex: 1; }
+  .about-intro-text .section-intro { margin-bottom: 0; }
+  .about-chartwell-btn { flex-shrink: 0; white-space: nowrap; }
+
+  /* DOMAINS */
+  .domains-section { background: var(--white); }
+  .domain {
+    margin-bottom: 3rem; padding-bottom: 3rem;
+    border-bottom: 1px solid var(--pale);
+  }
+  .domain:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+  .domain-header {
+    display: grid; grid-template-columns: 2fr 1fr;
+    grid-template-areas:
+      "headtext cover"
+      "tags     cover";
+    column-gap: 3rem; row-gap: 0;
+    margin-bottom: 1.2rem;
+    align-items: start;
+  }
+  .domain-head-text { text-align: left; grid-area: headtext; }
+  .domain-frameworks { grid-area: tags; }
+  .domain-right { grid-area: cover; }
+  .domain-number {
+    font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--light); margin-bottom: 0.5rem;
+  }
+  .domain-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.45rem; font-weight: 600; color: var(--navy);
+    margin-bottom: 0.25rem; line-height: 1.3;
+  }
+  .domain-subtitle {
+    font-size: 0.88rem; font-weight: 600; color: var(--accent);
+    margin-bottom: 0.8rem; font-style: italic;
+  }
+  .domain-text {
+    font-size: 0.9rem; color: var(--medium); line-height: 1.7;
+  }
+  .domain-right {
+    display: flex; flex-direction: column; gap: 0.35rem; justify-content: flex-start;
+    align-items: flex-end; text-align: right;
+  }
+  .domain-cover {
+    align-items: flex-end; gap: 0.8rem;
+  }
+  .domain-cover img {
+    width: 160px; border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  }
+  .domain-cover-placeholder {
+    width: 160px; aspect-ratio: 2/3; border-radius: 4px;
+    background: linear-gradient(135deg, #2e4057 0%, #1a1a2e 100%);
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    padding: 1rem;
+  }
+  .domain-book-meta {
+    font-size: 0.75rem; color: var(--light); text-align: center;
+    margin-top: 0.3rem; width: 160px;
+  }
+  .domain-book-meta a {
+    color: var(--light); text-decoration: underline;
+    text-decoration-color: rgba(0,0,0,0.2);
+  }
+  .domain-book-meta a:hover { color: var(--accent); }
+  .domain-frameworks {
+    margin-top: 0.8rem;
+    display: flex; flex-wrap: wrap; gap: 0.4rem;
+    justify-content: flex-start;
+  }
+  .framework-tag {
+    font-size: 0.72rem; font-weight: 500;
+    padding: 0.3rem 0.7rem; border-radius: 16px;
+    background: #f0f4f8; color: var(--slate);
+    letter-spacing: 0.01em;
+  }
+
+  .book-cover-text {
+    color: rgba(255,255,255,0.9); font-size: 0.82rem;
+    font-weight: 600; text-align: center; line-height: 1.35;
+  }
+  .book-cover-text small {
+    font-size: 0.62rem; font-weight: 400; opacity: 0.8;
+    display: block; margin-top: 0.3rem; line-height: 1.3;
+  }
+
+  /* CREDENTIALS */
+  .credentials-section { background: var(--bg); }
+  .credentials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
+  .credential-group h3 {
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--slate); margin-bottom: 0.75rem;
+  }
+  .credential-item {
+    font-size: 0.85rem; color: var(--medium); margin-bottom: 0.5rem; line-height: 1.5;
+  }
+  .credential-item strong { color: var(--navy); font-weight: 600; }
+
+  /* CONTACT */
+  .contact-section {
+    background: var(--navy); color: var(--white); text-align: center;
+    padding: 5rem 2rem;
+  }
+  .contact-section .section-label { color: rgba(255,255,255,0.4); }
+  .contact-section .section-title { color: var(--white); margin-bottom: 0.6rem; }
+  .contact-section .section-intro { color: rgba(255,255,255,0.65); margin: 0 auto 1rem; }
+  .contact-next {
+    font-size: 0.88rem; color: rgba(255,255,255,0.45);
+    margin-bottom: 2.5rem; font-style: italic;
+  }
+  .contact-row {
+    display: flex; justify-content: center; align-items: flex-end;
+    gap: 1.5rem; flex-wrap: wrap;
+  }
+  .contact-card {
+    display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+  }
+  .contact-card-label {
+    font-size: 0.72rem; color: rgba(255,255,255,0.45); font-weight: 600;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .contact-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    color: rgba(255,255,255,0.85); text-decoration: none;
+    font-size: 0.88rem; font-weight: 500;
+    padding: 0.65rem 1.5rem; border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 6px; transition: all 0.2s; white-space: nowrap;
+  }
+  .contact-btn:hover {
+    color: var(--white); border-color: rgba(255,255,255,0.5);
+    background: rgba(255,255,255,0.06);
+  }
+  .contact-btn svg { width: 15px; height: 15px; fill: currentColor; opacity: 0.7; }
+
+  footer {
+    text-align: center; padding: 1.5rem;
+    font-size: 0.75rem; color: rgba(255,255,255,0.3);
+    background: var(--navy); border-top: 1px solid rgba(255,255,255,0.06);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .hero {
+      grid-template-columns: 1fr 180px;
+      grid-template-areas:
+        "roles    photo"
+        "affil    affil"
+        "title    title"
+        "subtitle subtitle"
+        "ctas     ctas";
+      column-gap: 1.5rem; row-gap: 0.6rem; padding-top: 7rem;
+    }
+    .hero-photo { width: 100%; max-width: 180px; height: auto; min-height: 0; aspect-ratio: 1 / 1; align-self: start; }
+    .hero h1 { font-size: 2.1rem; }
+    .affil-desktop { display: none; }
+    .affil-mobile { display: inline; }
+    .section-title.hero-size { font-size: 2.1rem; }
+    .domain-header {
+      grid-template-columns: 1fr 130px;
+      grid-template-areas:
+        "headtext headtext"
+        "tags     cover";
+      column-gap: 1.5rem; row-gap: 0.5rem;
+    }
+    .domain-cover img { width: 120px; }
+    .domain-cover-placeholder { width: 120px; }
+    .domain-book-meta { width: 120px; }
+    .about-intro-row { flex-direction: column; align-items: flex-start; gap: 1.2rem; }
+    .credentials-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .sector-cards { grid-template-columns: repeat(2, 1fr); }
+  }
+  /* PHONE breakpoint — patches ship-blockers at 375px (iPhone) */
+  @media (max-width: 600px) {
+    .nav-inner { padding: 0.9rem 1rem; }
+    .nav-name { font-size: 1rem; letter-spacing: 0; }
+    section { padding-left: 1.2rem; padding-right: 1.2rem; }
+    .hero { padding: 6rem 1.2rem 2.5rem; column-gap: 1rem; row-gap: 0.4rem; grid-template-columns: 1fr 100px; }
+    .hero h1 { font-size: 1.45rem; line-height: 1.18; }
+    .hero .subtitle { font-size: 0.92rem; margin-bottom: 1.2rem; }
+    .hero-photo { width: 100%; max-width: 100px; height: auto; min-height: 0; aspect-ratio: 1 / 1; align-self: start; }
+    .hero-ctas { flex-direction: row; gap: 0.5rem; }
+    .hero-ctas .btn { flex: 1; text-align: center; font-size: 0.78rem; padding: 0.7rem 0.5rem; }
+    .section-title.hero-size { font-size: 1.8rem; }
+    .sector-cards { grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+    .sector-card { padding: 1rem 0.8rem; }
+    .sector-label { font-size: 0.7rem; }
+    .sector-name { font-size: 0.78rem; line-height: 1.25; }
+    .credentials-grid { grid-template-columns: 1fr; gap: 1rem; }
+    .domain-header { column-gap: 1rem; row-gap: 0.5rem; grid-template-columns: 1fr 100px; }
+    .domain-cover img, .domain-cover-placeholder { width: 100px; }
+    .domain-book-meta { width: 100px; }
+    .container { padding-left: 0; padding-right: 0; }
+    footer { font-size: 0.7rem; padding: 1.2rem 1rem; }
+  }
+  .hamburger {
+    display: none; background: none; border: none; cursor: pointer;
+    width: 44px; height: 44px; padding: 0;
+    align-items: center; justify-content: center; flex-direction: column;
+  }
+  .hamburger span { display: block; width: 22px; height: 2px; background: var(--navy); margin: 3px 0; transition: 0.3s; }
+  @media (max-width: 768px) {
+    .hamburger { display: flex; }
+    .nav-links.open {
+      display: flex; flex-direction: column;
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--white); padding: 1.2rem 1.5rem;
+      border-bottom: 1px solid var(--pale); gap: 0.9rem;
+    }
+    .nav-links.open a { padding: 0.5rem 0; min-height: 44px; display: flex; align-items: center; }
+  }
+
+  /* TRILINGUAL TOGGLE — hide zh and fr by default, show based on body class */
+  [data-lang="zh"], [data-lang="fr"] { display: none; }
+  div[data-lang="zh"], p[data-lang="zh"], span[data-lang="zh"], h1[data-lang="zh"], h2[data-lang="zh"], h3[data-lang="zh"] { display: none; }
+  div[data-lang="fr"], p[data-lang="fr"], span[data-lang="fr"], h1[data-lang="fr"], h2[data-lang="fr"], h3[data-lang="fr"] { display: none; }
+  /* ZH active */
+  body.zh [data-lang="zh"] { display: initial; }
+  body.zh [data-lang="en"] { display: none; }
+  body.zh [data-lang="fr"] { display: none; }
+  body.zh div[data-lang="zh"], body.zh p[data-lang="zh"], body.zh span[data-lang="zh"], body.zh h1[data-lang="zh"], body.zh h2[data-lang="zh"], body.zh h3[data-lang="zh"] { display: block; }
+  body.zh div[data-lang="en"], body.zh p[data-lang="en"], body.zh span[data-lang="en"], body.zh h1[data-lang="en"], body.zh h2[data-lang="en"], body.zh h3[data-lang="en"] { display: none; }
+  body.zh div[data-lang="fr"], body.zh p[data-lang="fr"], body.zh span[data-lang="fr"], body.zh h1[data-lang="fr"], body.zh h2[data-lang="fr"], body.zh h3[data-lang="fr"] { display: none; }
+  /* FR active */
+  body.fr [data-lang="fr"] { display: initial; }
+  body.fr [data-lang="en"] { display: none; }
+  body.fr [data-lang="zh"] { display: none; }
+  body.fr div[data-lang="fr"], body.fr p[data-lang="fr"], body.fr span[data-lang="fr"], body.fr h1[data-lang="fr"], body.fr h2[data-lang="fr"], body.fr h3[data-lang="fr"] { display: block; }
+  body.fr div[data-lang="en"], body.fr p[data-lang="en"], body.fr span[data-lang="en"], body.fr h1[data-lang="en"], body.fr h2[data-lang="en"], body.fr h3[data-lang="en"] { display: none; }
+  body.fr div[data-lang="zh"], body.fr p[data-lang="zh"], body.fr span[data-lang="zh"], body.fr h1[data-lang="zh"], body.fr h2[data-lang="zh"], body.fr h3[data-lang="zh"] { display: none; }
+  /* Inline spans */
+  span[data-lang="zh"], span[data-lang="fr"] { display: none; }
+  body.zh span[data-lang="zh"] { display: inline; }
+  body.zh span[data-lang="en"] { display: none; }
+  body.zh span[data-lang="fr"] { display: none; }
+  body.fr span[data-lang="fr"] { display: inline; }
+  body.fr span[data-lang="en"] { display: none; }
+  body.fr span[data-lang="zh"] { display: none; }
+  /* Flex/grid containers */
+  .contact-row[data-lang="zh"], .contact-row[data-lang="fr"] { display: none; }
+  body.zh .contact-row[data-lang="zh"] { display: flex; }
+  body.zh .contact-row[data-lang="en"] { display: none; }
+  body.fr .contact-row[data-lang="fr"] { display: flex; }
+  body.fr .contact-row[data-lang="en"] { display: none; }
+  .credentials-grid[data-lang="zh"], .credentials-grid[data-lang="fr"] { display: none; }
+  body.zh .credentials-grid[data-lang="zh"] { display: grid; }
+  body.zh .credentials-grid[data-lang="en"] { display: none; }
+  body.fr .credentials-grid[data-lang="fr"] { display: grid; }
+  body.fr .credentials-grid[data-lang="en"] { display: none; }
+  .sector-cards[data-lang="zh"], .sector-cards[data-lang="fr"] { display: none; }
+  body.zh .sector-cards[data-lang="zh"] { display: grid; }
+  body.zh .sector-cards[data-lang="en"] { display: none; }
+  body.fr .sector-cards[data-lang="fr"] { display: grid; }
+  body.fr .sector-cards[data-lang="en"] { display: none; }
+  .domain-frameworks[data-lang="zh"], .domain-frameworks[data-lang="fr"] { display: none; }
+  body.zh .domain-frameworks[data-lang="zh"] { display: flex; }
+  body.zh .domain-frameworks[data-lang="en"] { display: none; }
+  body.fr .domain-frameworks[data-lang="fr"] { display: flex; }
+  body.fr .domain-frameworks[data-lang="en"] { display: none; }
+.aci-intro { padding-top: 8rem; background: var(--bg); }
+.aci-intro h1 { font-family: 'Playfair Display', serif; line-height: 1.15; font-size: clamp(2rem,5vw,3.4rem); margin-bottom: 1rem; }
+.aci-intro .section-intro { margin-bottom: 1rem; }
+.aci-page .domain-text { max-width: 76ch; }
+.aci-page .domain-text + .domain-text { margin-top: .65rem; }
+.aci-grid { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:2rem; margin-top:2rem; }
+.aci-page section:nth-child(even) { background:var(--bg); }
+.aci-page .btn { margin-top:1.4rem; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-inner">
+    <div class="nav-left">
+      <a href="https://www.linkedin.com/in/josephpress/" class="nav-linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a href="/" class="nav-name">Prof. Joseph Press, PhD</a>
+    </div>
+    <div class="nav-right">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="/"><span data-lang="en">Home</span><span data-lang="fr">Accueil</span><span data-lang="zh">主页</span></a></li>
+        <li><a href="/sino-signals/">Sino-Signals</a></li>
+        <li><a href="/aci2/" aria-current="page" aria-label="ACI² — Agentic Company Intelligence">ACI²</a></li>
+      </ul>
+      <select class="lang-select" id="langSelect" aria-label="Language" onchange="setLang(this.value)">
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="zh">中文</option>
+      </select>
+      <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<main class="aci-page"><section class="aci-intro"><div class="container"><h1>ACI² · Agentic Company Intelligence</h1><p class="section-intro" data-lang="en">How can a company use AI to strengthen the way its people innovate, make decisions, and learn together?</p>
+<p class="section-intro" data-lang="fr">Comment l’IA peut-elle aider les équipes à innover, à décider et à apprendre ensemble ?</p>
+<p class="section-intro" data-lang="zh">企业如何利用AI，让团队更好地创新、决策并共同学习？</p><p class="domain-text" data-lang="en">I work with innovation and leadership teams on a decision they already face. Together we look at how the work gets done, where AI might help, and how the team will judge the result.</p>
+<p class="domain-text" data-lang="fr">J’accompagne des équipes de direction et d’innovation à partir d’une décision concrète. Ensemble, nous examinons le travail réel, l’apport possible de l’IA et la manière d’en apprécier les résultats.</p>
+<p class="domain-text" data-lang="zh">我与创新和领导团队从一项真实决策入手，共同梳理工作如何开展、AI可以在哪些环节提供帮助，以及团队如何评估结果。</p></div></section><section><div class="container"><h2 class="section-title" data-lang="en">From creative practice to company practice</h2>
+<h2 class="section-title" data-lang="fr">De la pratique créative à la pratique collective</h2>
+<h2 class="section-title" data-lang="zh">从个人创作到组织实践</h2>
+<p class="domain-text" data-lang="en">In <em>Agentic Creative Intelligence</em>, Yilin Wang and I explore how practitioners work with AI while exercising creative judgment. ACI² takes that question into the company. When one team finds a better way to work, how can another learn from the experiment and decide whether it applies?</p>
+<p class="domain-text" data-lang="fr">Dans <em>Agentic Creative Intelligence</em>, Yilin Wang et moi explorons comment travailler avec l’IA tout en exerçant son jugement créatif. ACI² porte cette question dans l’entreprise. Comment une équipe peut-elle tirer parti de l’expérience d’une autre et juger si elle est transposable ?</p>
+<p class="domain-text" data-lang="zh">在与Yilin Wang合著的《Agentic Creative Intelligence》中，我们探讨实践者如何在与AI协作时发挥创造性判断。ACI²把这个问题带入企业：一个团队找到更好的方法后，其他团队如何从中学习，并判断它是否适用？</p><p class="domain-text" data-lang="en">Our IDeaLs research at Politecnico di Milano examined how people engage in digital transformation. Earlier technology waves taught us how much depends on participation and shared purpose. AI gives that lesson new urgency: a team can change how it produces work faster than the company can change how that work is reviewed, trusted and acted upon.</p>
+<p class="domain-text" data-lang="fr">Nos recherches IDeaLs au Politecnico di Milano portaient sur la participation à la transformation numérique. Les vagues technologiques précédentes ont montré l’importance d’un but partagé. Avec l’IA, une équipe peut modifier sa façon de produire plus vite que l’entreprise ne peut adapter ses façons de vérifier les résultats et de s’en servir pour décider.</p>
+<p class="domain-text" data-lang="zh">我们在米兰理工大学开展的IDeaLs研究关注人们如何参与数字化转型。以往技术变革让我们认识到，共同目标和参与至关重要。AI使这一问题更加迫切：团队改变产出方式的速度，可能超过企业调整审核、信任与决策机制的速度。</p></div></section><section><div class="container"><h2 class="section-title" data-lang="en">One innovation challenge, six decisions</h2>
+<h2 class="section-title" data-lang="fr">Un enjeu d’innovation, six décisions</h2>
+<h2 class="section-title" data-lang="zh">一个创新课题，六项决策</h2>
+<p class="domain-text" data-lang="en">Suppose a product team wants to learn faster from customer interviews. AI can produce a first synthesis in an afternoon. The harder question is whether the team has heard enough to change the product.</p>
+<p class="domain-text" data-lang="fr">Prenons une équipe produit qui souhaite tirer plus vite les enseignements des entretiens clients. L’IA peut produire une première synthèse en un après-midi. Reste à savoir si les témoignages justifient une modification du produit.</p>
+<p class="domain-text" data-lang="zh">假设一个产品团队希望更快地从客户访谈中获得洞察。AI一个下午就可以完成初步汇总，但这些证据是否足以支持产品调整？</p><div class="aci-grid"><article><h3 class="domain-title" data-lang="en">Innovation strategy</h3>
+<h3 class="domain-title" data-lang="fr">Stratégie d’innovation</h3>
+<h3 class="domain-title" data-lang="zh">创新战略</h3><p class="domain-text" data-lang="en">Which decision needs better customer evidence: choosing a problem, selecting a concept, or funding a test? Agree on that decision before choosing a tool.</p>
+<p class="domain-text" data-lang="fr">Quelle décision demande de mieux comprendre les clients : cerner un problème, retenir un concept ou financer un essai ? Précisons-la avant de choisir un outil.</p>
+<p class="domain-text" data-lang="zh">先明确哪项决策需要更充分的客户证据：界定问题、选择概念，还是为试验投入资源？再考虑工具。</p></article>
+<article><h3 class="domain-title" data-lang="en">Operational processes</h3>
+<h3 class="domain-title" data-lang="fr">Processus opérationnels</h3>
+<h3 class="domain-title" data-lang="zh">运营流程</h3><p class="domain-text" data-lang="en">Trace the path from interview to product brief. Where could AI help, and where should someone check a conclusion against the original interviews?</p>
+<p class="domain-text" data-lang="fr">Suivons le parcours de l’entretien au cahier des charges. Où l’IA peut-elle aider ? À quel moment revenir aux témoignages pour vérifier une conclusion ?</p>
+<p class="domain-text" data-lang="zh">梳理从访谈到产品简报的流程。哪些环节适合借助AI，哪些结论需要回到访谈原文核实？</p></article>
+<article><h3 class="domain-title" data-lang="en">Existing technologies</h3>
+<h3 class="domain-title" data-lang="fr">Technologies existantes</h3>
+<h3 class="domain-title" data-lang="zh">现有技术</h3><p class="domain-text" data-lang="en">Can the team test the idea with its existing research repository and approved AI tools? Check data quality, permissions and integration before adding another platform.</p>
+<p class="domain-text" data-lang="fr">Peut-on tester l’idée avec la base de recherche et les outils d’IA déjà autorisés ? Examinons la qualité des données, les droits d’accès et les intégrations nécessaires.</p>
+<p class="domain-text" data-lang="zh">团队能否利用现有研究资料库和已获准使用的AI工具开展试验？先检查数据质量、权限和系统对接需求。</p></article>
+<article><h3 class="domain-title" data-lang="en">Organization design</h3>
+<h3 class="domain-title" data-lang="fr">Organisation et responsabilités</h3>
+<h3 class="domain-title" data-lang="zh">组织设计</h3><p class="domain-text" data-lang="en">When research, product and IT share a workflow, who owns the decision? Agree who can approve an experiment, challenge a finding or stop a rollout.</p>
+<p class="domain-text" data-lang="fr">Quand recherche, produit et informatique travaillent ensemble, qui décide ? Précisons qui peut autoriser un essai, contester une conclusion ou suspendre un déploiement.</p>
+<p class="domain-text" data-lang="zh">当研究、产品和技术团队共用一套流程时，谁负责决策？明确谁能批准试验、质疑结论或暂停推广。</p></article>
+<article><h3 class="domain-title" data-lang="en">People and learning</h3>
+<h3 class="domain-title" data-lang="fr">Compétences et formation</h3>
+<h3 class="domain-title" data-lang="zh">人员与培训</h3><p class="domain-text" data-lang="en">Practice with a real interview. Researchers learn to spot a missing voice in an AI summary. Sponsors learn to judge whether the evidence warrants investment.</p>
+<p class="domain-text" data-lang="fr">Travaillons sur un entretien réel. Les chercheurs apprennent à repérer les voix absentes d’une synthèse IA, et les responsables à juger si les résultats justifient un investissement.</p>
+<p class="domain-text" data-lang="zh">用真实访谈开展培训。研究人员练习识别AI摘要遗漏的声音，项目负责人练习判断证据是否足以支持投资。</p></article>
+<article><h3 class="domain-title" data-lang="en">Workplace</h3>
+<h3 class="domain-title" data-lang="fr">Environnement de travail</h3>
+<h3 class="domain-title" data-lang="zh">工作场所</h3><p class="domain-text" data-lang="en">If synthesis takes less time, how should the team use its time together? Try dedicating the next workshop to customers whose experiences challenge the emerging consensus.</p>
+<p class="domain-text" data-lang="fr">Si la synthèse prend moins de temps, comment employer le temps collectif ? Consacrons le prochain atelier aux clients dont l’expérience remet en cause le consensus.</p>
+<p class="domain-text" data-lang="zh">如果整理资料所需时间缩短，团队该如何利用共同工作的时间？可以在下次工作坊中倾听那些与初步共识不符的客户经历。</p></article></div></div></section><section><div class="container"><h2 class="section-title" data-lang="en">Working with your team</h2>
+<h2 class="section-title" data-lang="fr">Travailler avec votre équipe</h2>
+<h2 class="section-title" data-lang="zh">与您的团队合作</h2>
+<p class="domain-text" data-lang="en">We begin with the sponsor and the people doing the work. We name the decision, map the current workflow and agree what improvement would look like. Then we design a bounded pilot, with clear responsibilities and time for the team to practice.</p>
+<p class="domain-text" data-lang="fr">Nous partons de la décision à prendre avec le responsable du projet et les personnes qui réalisent le travail. Nous décrivons les pratiques actuelles, définissons les progrès attendus et préparons un essai délimité, avec des responsabilités claires et du temps pour apprendre.</p>
+<p class="domain-text" data-lang="zh">从项目负责人和一线同事开始，我们明确决策、梳理现有流程，并约定改善的标准。然后共同设计范围明确的试点，分清职责，安排练习时间。</p><p class="domain-text" data-lang="en">Before the pilot, we choose what to observe: quality, time, rework and the team’s experience. At the review, we decide whether to extend, adapt or stop. An ACI² culture becomes visible when a colleague can challenge an AI finding, trace it to its source and share what the team learned, including what failed.</p>
+<p class="domain-text" data-lang="fr">Avant l’essai, nous choisissons quoi observer : qualité, délais, reprises et expérience de l’équipe. Au bilan, nous décidons de poursuivre, d’adapter ou d’arrêter. Une culture ACI² prend forme quand chacun peut questionner un résultat, en retrouver la source et partager les enseignements, y compris les échecs.</p>
+<p class="domain-text" data-lang="zh">试点前，我们约定观察质量、耗时、返工和团队体验。复盘时，共同决定扩大、调整还是停止试点。当同事能够质疑AI结论、追溯来源，并分享团队的经验与失败时，ACI²文化便开始形成。</p><p class="domain-text" data-lang="en">Bring a strategic priority, a pilot that has stalled, or a workflow your team is reconsidering.</p>
+<p class="domain-text" data-lang="fr">Apportez une priorité stratégique, un projet pilote au point mort ou une pratique que votre équipe souhaite repenser.</p>
+<p class="domain-text" data-lang="zh">欢迎带来一项战略重点、一个停滞的试点，或一套团队正在重新思考的流程。</p><a class="btn btn-primary" href="https://calendar.app.google/vZRiTnxbnzyKxUYG6"><span class="" data-lang="en">Discuss an AI initiative</span>
+<span class="" data-lang="fr">Échanger sur un projet d’IA</span>
+<span class="" data-lang="zh">探讨AI项目</span></a></div></section><!-- INDUSTRY EXPERIENCE -->
+<section class="logo-bar" id="organizations">
+  <div class="logo-bar-inner">
+    <h2 class="section-title hero-size" style="margin-bottom: 2rem;" data-lang="en">Industry Experience</h2>
+    <h2 class="section-title hero-size" style="margin-bottom: 2rem;" data-lang="fr">Exp&eacute;rience sectorielle</h2>
+    <h2 class="section-title hero-size" style="margin-bottom: 2rem;" data-lang="zh">行业经验</h2>
+    <div class="sector-cards" data-lang="en">
+      <div class="sector-card">
+        <p class="sector-label">Technology</p>
+        <div class="sector-names">
+          <span class="sector-name">Samsung</span>
+          <span class="sector-name">HP</span>
+          <span class="sector-name">AutoDesk</span>
+          <span class="sector-name">Verizon</span>
+          <span class="sector-name">Swisscom</span>
+          <span class="sector-name">Honeywell</span>
+          <span class="sector-name">STG</span>
+          <span class="sector-name">AOL Time Warner</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Pharma &amp; Health</p>
+        <div class="sector-names">
+          <span class="sector-name">Novartis</span>
+          <span class="sector-name">Roche</span>
+          <span class="sector-name">Pfizer</span>
+          <span class="sector-name">Takeda</span>
+          <span class="sector-name">Philips</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Financial Services</p>
+        <div class="sector-names">
+          <span class="sector-name">Credit Suisse</span>
+          <span class="sector-name">HSBC</span>
+          <span class="sector-name">Zurich Insurance</span>
+          <span class="sector-name">AIG</span>
+          <span class="sector-name">Citibank</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Consumer</p>
+        <div class="sector-names">
+          <span class="sector-name">Nestl&eacute;</span>
+          <span class="sector-name">Coca-Cola</span>
+          <span class="sector-name">McDonald's</span>
+          <span class="sector-name">Walmart</span>
+          <span class="sector-name">Moncler</span>
+          <span class="sector-name">Agrolimen</span>
+          <span class="sector-name">Clorox</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Manufacturing</p>
+        <div class="sector-names">
+          <span class="sector-name">Porsche</span>
+          <span class="sector-name">BMW Brilliance (China)</span>
+          <span class="sector-name">Owens-Illinois</span>
+          <span class="sector-name">John Deere</span>
+          <span class="sector-name">Westrock</span>
+          <span class="sector-name">BASF</span>
+          <span class="sector-name">Devon</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Education &amp; NGO</p>
+        <div class="sector-names">
+          <span class="sector-name">IMD</span>
+          <span class="sector-name">Mannheim Business School</span>
+          <span class="sector-name">Hasso Plattner Institute</span>
+          <span class="sector-name">Politecnico di Milano</span>
+          <span class="sector-name">UNICEF</span>
+          <span class="sector-name">ICRC</span>
+          <span class="sector-name">World Resources Institute</span>
+        </div>
+      </div>
+    </div>
+    <div class="sector-cards" data-lang="fr">
+      <div class="sector-card">
+        <p class="sector-label">Technologie</p>
+        <div class="sector-names">
+          <span class="sector-name">Samsung</span>
+          <span class="sector-name">HP</span>
+          <span class="sector-name">AutoDesk</span>
+          <span class="sector-name">Verizon</span>
+          <span class="sector-name">Swisscom</span>
+          <span class="sector-name">Honeywell</span>
+          <span class="sector-name">STG</span>
+          <span class="sector-name">AOL Time Warner</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Pharma &amp; Sant&eacute;</p>
+        <div class="sector-names">
+          <span class="sector-name">Novartis</span>
+          <span class="sector-name">Roche</span>
+          <span class="sector-name">Pfizer</span>
+          <span class="sector-name">Takeda</span>
+          <span class="sector-name">Philips</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Services financiers</p>
+        <div class="sector-names">
+          <span class="sector-name">Credit Suisse</span>
+          <span class="sector-name">HSBC</span>
+          <span class="sector-name">Zurich Insurance</span>
+          <span class="sector-name">AIG</span>
+          <span class="sector-name">Citibank</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Grande consommation</p>
+        <div class="sector-names">
+          <span class="sector-name">Nestl&eacute;</span>
+          <span class="sector-name">Coca-Cola</span>
+          <span class="sector-name">McDonald's</span>
+          <span class="sector-name">Walmart</span>
+          <span class="sector-name">Moncler</span>
+          <span class="sector-name">Agrolimen</span>
+          <span class="sector-name">Clorox</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">Industrie</p>
+        <div class="sector-names">
+          <span class="sector-name">Porsche</span>
+          <span class="sector-name">BMW Brilliance (Chine)</span>
+          <span class="sector-name">Owens-Illinois</span>
+          <span class="sector-name">John Deere</span>
+          <span class="sector-name">Westrock</span>
+          <span class="sector-name">BASF</span>
+          <span class="sector-name">Devon</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">&Eacute;ducation &amp; ONG</p>
+        <div class="sector-names">
+          <span class="sector-name">IMD</span>
+          <span class="sector-name">Mannheim Business School</span>
+          <span class="sector-name">Hasso Plattner Institute</span>
+          <span class="sector-name">Politecnico di Milano</span>
+          <span class="sector-name">UNICEF</span>
+          <span class="sector-name">CICR</span>
+          <span class="sector-name">World Resources Institute</span>
+        </div>
+      </div>
+    </div>
+    <div class="sector-cards" data-lang="zh">
+      <div class="sector-card">
+        <p class="sector-label">技术</p>
+        <div class="sector-names">
+          <span class="sector-name">Samsung</span>
+          <span class="sector-name">HP</span>
+          <span class="sector-name">AutoDesk</span>
+          <span class="sector-name">Verizon</span>
+          <span class="sector-name">Swisscom</span>
+          <span class="sector-name">Honeywell</span>
+          <span class="sector-name">STG</span>
+          <span class="sector-name">AOL Time Warner</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">制药与健康</p>
+        <div class="sector-names">
+          <span class="sector-name">Novartis</span>
+          <span class="sector-name">Roche</span>
+          <span class="sector-name">Pfizer</span>
+          <span class="sector-name">Takeda</span>
+          <span class="sector-name">Philips</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">金融服务</p>
+        <div class="sector-names">
+          <span class="sector-name">Credit Suisse</span>
+          <span class="sector-name">HSBC</span>
+          <span class="sector-name">Zurich Insurance</span>
+          <span class="sector-name">AIG</span>
+          <span class="sector-name">Citibank</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">消费品</p>
+        <div class="sector-names">
+          <span class="sector-name">Nestl&eacute;</span>
+          <span class="sector-name">Coca-Cola</span>
+          <span class="sector-name">McDonald's</span>
+          <span class="sector-name">Walmart</span>
+          <span class="sector-name">Moncler</span>
+          <span class="sector-name">Agrolimen</span>
+          <span class="sector-name">Clorox</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">制造业</p>
+        <div class="sector-names">
+          <span class="sector-name">Porsche</span>
+          <span class="sector-name">BMW Brilliance（中国）</span>
+          <span class="sector-name">Owens-Illinois</span>
+          <span class="sector-name">John Deere</span>
+          <span class="sector-name">Westrock</span>
+          <span class="sector-name">BASF</span>
+          <span class="sector-name">Devon</span>
+        </div>
+      </div>
+      <div class="sector-card">
+        <p class="sector-label">教育与非营利</p>
+        <div class="sector-names">
+          <span class="sector-name">IMD</span>
+          <span class="sector-name">Mannheim Business School</span>
+          <span class="sector-name">Hasso Plattner Institute</span>
+          <span class="sector-name">Politecnico di Milano</span>
+          <span class="sector-name">UNICEF</span>
+          <span class="sector-name">ICRC</span>
+          <span class="sector-name">World Resources Institute</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section></main>
+<footer><span data-lang="en">&copy; 2026 Joseph Press</span><span data-lang="fr">&copy; 2026 Joseph Press</span><span data-lang="zh">&copy; 2026 Joseph Press</span></footer>
+
+<script>
+  function setLang(lang) {
+    document.body.className = (lang === 'en') ? '' : lang;
+    var sel = document.getElementById('langSelect');
+    if (sel && sel.value !== lang) sel.value = lang;
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang === 'fr' ? 'fr' : 'en';
+  }
+  window.addEventListener('scroll', () => {
+    document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 20);
+  });
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
+  });
+  // Email buttons: try the visitor's mail client; if none responds, fall back to Gmail compose.
+  function openMail(evt, to, subject) {
+    if (evt) evt.preventDefault();
+    var su = encodeURIComponent(subject);
+    var mailto = 'mailto:' + to + '?subject=' + su;
+    var gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(to) + '&su=' + su;
+    var launched = false;
+    function onBlur() { launched = true; }
+    window.addEventListener('blur', onBlur, { once: true });
+    setTimeout(function () {
+      window.removeEventListener('blur', onBlur);
+      if (!launched && document.hasFocus()) {
+        window.open(gmail, '_blank', 'noopener');
+      }
+    }, 500);
+    window.location.href = mailto;
+    return false;
+  }
+</script>
+</body>
+</html>
