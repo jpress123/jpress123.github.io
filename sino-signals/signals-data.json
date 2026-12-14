@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-14-pboc-ai-monetary-financial-stability",
+    "date": "2026-12-14",
+    "day_number": 316,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "PBOC Links AI Finance to Monetary and Stability Risks",
+    "title_cn": "中国央行将人工智能金融与货币稳定风险一并审视",
+    "source_url": "https://www1.xinhuanet.com/20261203/6241be0b662948cfb9999b274ad1a0ac/c.html",
+    "source_name": "Xinhua",
+    "tags": [
+      "AI finance",
+      "monetary policy",
+      "financial stability"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "At a December 3 meeting co-hosted by the People’s Bank of China and the IMF, PBOC Governor Pan Gongsheng said the central bank would strengthen financing support for AI companies and study AI’s effects on growth, monetary policy and financial stability. He described possible long-term productivity and price effects alongside near-term investment and inflation pressures, and noted that highly connected AI financing risks can cross borders.",
+      "china_scale": "The PBOC described a dual role for policy: financing technology-sector innovation while evaluating its macroeconomic and financial risks. It also said it would cautiously advance financial-sector AI use in monetary-policy analysis, risk identification and supervisory services; these are stated intentions, not verified deployments.",
+      "global_impact": "For central banks and financial institutions, AI investment now intersects with credit conditions, inflation forecasts and interconnected market exposures. The PBOC’s framing makes cross-border spillovers an explicit monitoring question, not proof that a crisis or specific loss has occurred.",
+      "monday_morning": "Map AI-related lending, leverage and exposures across the institution and its counterparties. Ask risk, treasury and policy teams to test how different adoption and financing paths could affect credit, inflation and financial stability.",
+      "related_notes": "Xinhua reported the PBOC Governor’s remarks on December 3, 2026. The story says the symposium was co-hosted with the IMF. No direct PBOC transcript was found in this scan; attribute claims to Xinhua’s report of the Governor’s remarks."
+    }
+  },
+  {
+    "id": "2026-12-14-miit-vehicle-safety-draft",
+    "date": "2026-12-14",
+    "day_number": 315,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "China Opens Vehicle Data and Parking Safety Standards for Comment",
+    "title_cn": "中国就汽车数据与泊车安全标准征求意见",
+    "source_url": "https://wap.miit.gov.cn/gzcy/yjzj/art/2026/art_e8f18397fd014e1b87b3b05e4706ffc6.html",
+    "source_name": "Ministry of Industry and Information Technology",
+    "tags": [
+      "connected vehicles",
+      "vehicle data security",
+      "parking assistance"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "On October 20, China’s Ministry of Industry and Information Technology opened consultation on five draft mandatory national vehicle standards, with comments due December 19. The package includes Automotive Data Security Requirements, safety requirements for intelligent connected vehicle parking assistance, and automated parking systems. These are proposals, not adopted rules.",
+      "china_scale": "A national standards process can align manufacturer and supplier expectations across a large vehicle market, but the final requirements and implementation timetable remain undecided. The consultation gives industry participants a short window to comment on both data handling and parking-system safety.",
+      "global_impact": "Automakers and suppliers serving China should assess how the drafts could affect data governance, validation and design of parking-assistance functions. Global leaders should distinguish an active proposal from a binding requirement and prepare for the possibility of cross-market compliance divergence.",
+      "monday_morning": "Read the three vehicle-related drafts and submit evidence-backed comments before December 19. Map proposed data and parking-safety obligations to product teams, testing, suppliers and post-market incident processes.",
+      "related_notes": "Official MIIT notice dated October 20, 2026; public-comment deadline December 19, 2026. The source provides draft texts and explanatory documents. No final standard or deployment outcome is claimed. TechNode searches did not surface a relevant report on this consultation."
+    }
+  },
+  {
     "id": "2026-12-13-xiaomi-ai-glasses-pro",
     "date": "2026-12-13",
     "day_number": 314,
