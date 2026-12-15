@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-15-jinhua-vocational-training-agents",
+    "date": "2026-12-15",
+    "day_number": 318,
+    "category": "Deep Tech & Research",
+    "category_emoji": "🔬",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "Jinhua Demonstrates AI Tutors in Vocational Training Labs",
+    "title_cn": "金华职业技术大学在实训室演示智能体",
+    "source_url": "https://www.jhc.edu.cn/2026/1214/c8746a200987/page.htm",
+    "source_name": "Jinhua University of Vocational Technology",
+    "tags": [
+      "vocational education",
+      "training labs",
+      "virtual patients"
+    ],
+    "related_signals": [],
+    "industry_lens": "education",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 14, Jinhua University of Vocational Technology reviewed prototypes in four teaching labs as part of a Ministry of Education digitisation pilot. Demonstrations included a virtual patient in medicine and an AI process tutor in pharmaceutical engineering.",
+      "china_scale": "The university brought instructors, administrators and IT staff into the practical teaching spaces to examine progress together. It identified instructor availability and access for working technicians as priorities.",
+      "global_impact": "Vocational schools can evaluate a tutor against the practical task that an instructor usually supervises. The university published demonstrations and next steps, leaving learner outcomes to be measured.",
+      "monday_morning": "Ask instructors to name one error a trainee must recognise unaided. Assess whether learners can spot it after the tutor has been switched off.",
+      "related_notes": "University report and captioned photographs document a pilot review."
+    }
+  },
+  {
+    "id": "2026-12-15-luhe-hospital-equipment-alarms",
+    "date": "2026-12-15",
+    "day_number": 317,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "strong",
+    "strength_emoji": "🔴",
+    "impact_score": 3,
+    "title_en": "Luhe Hospital Sends Engineers Directly to Equipment Alarms",
+    "title_cn": "潞河医院按设备告警调度巡检",
+    "source_url": "https://xinwen.bjd.com.cn/content/s6b1a450ee4b039a8e2f4a2bf.html",
+    "source_name": "Beijing Daily",
+    "tags": [
+      "hospital operations",
+      "facilities monitoring",
+      "equipment response"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 10 Beijing Daily reported that Beijing Luhe Hospital had connected equipment sensors to an AI-assisted monitoring platform. Its deputy director said average response to equipment faults fell from half an hour to under five minutes.",
+      "china_scale": "The cooling team can see 800 equipment monitoring points on one screen. Staff now make scheduled rounds weekly and visit specific equipment when alarms sound.",
+      "global_impact": "Hospitals can assess facilities AI through the time people take to reach a fault. The reported figure measures response, leaving time to repair and the effect on patient services open.",
+      "monday_morning": "Ask facilities managers to compare alarm, acknowledgement and repair times. Include missed faults and the cost of keeping a manual fallback.",
+      "related_notes": "Original reporting includes a photograph of an operator monitoring equipment. Timing is hospital-reported."
+    }
+  },
+  {
     "id": "2026-12-14-pboc-ai-monetary-financial-stability",
     "date": "2026-12-14",
     "day_number": 316,
