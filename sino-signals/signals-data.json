@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-16-seres-airob-factory-inspection",
+    "date": "2026-12-16",
+    "day_number": 320,
+    "category": "Robotics & Embodied AI",
+    "category_emoji": "🤖",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Seres Builds Its Robotics Brand Around Factory Inspection Work",
+    "title_cn": "赛力斯以工厂质检实践拓展机器人业务",
+    "source_url": "https://www.eet-china.com/news/202612142086.html",
+    "source_name": "EE Times China",
+    "tags": [
+      "vehicle inspection",
+      "industrial robots",
+      "quality control"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "Seres introduced its AIROB brand on December 14 after deploying humanoid robots at its Chongqing car factory. EE Times China reported that one assists with underbody checks and another checks paint, panel gaps and vehicle configuration.",
+      "china_scale": "The plant gives engineers repeatable tasks and finished vehicles to inspect. Seres also outlined plans for a common industrial chassis and developer tools that other customers could adapt.",
+      "global_impact": "A carmaker developing inspection hardware has access to the people who already decide whether a defect stops a vehicle. Buyers at other plants still need evidence about missed defects, integration costs and performance on their own models.",
+      "monday_morning": "Ask a quality supervisor to compare robot and inspector findings for one defect class. Track disagreements through final disposition before expanding the system’s role.",
+      "related_notes": "TechNode credited EE Times China. The outlet attributes factory details to company information reported by Yicai. The December 17 consumer product unveiling was still scheduled at dispatch time."
+    }
+  },
+  {
+    "id": "2026-12-16-hainan-life-story-film-trailers",
+    "date": "2026-12-16",
+    "day_number": 319,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Hainan Pairs Storytellers With AI Filmmakers for Industry Pitches",
+    "title_cn": "海南将真实故事作者与AI影像团队配对制作路演预告片",
+    "source_url": "https://www.sanya.gov.cn/sanyasite/syyw/202612/308fb3e6a6ff4d0da6fb917a522d8e48.shtml",
+    "source_name": "Sanya Daily",
+    "tags": [
+      "film development",
+      "story rights",
+      "AI trailers"
+    ],
+    "related_signals": [],
+    "industry_lens": "entertainment",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 7, eight teams began a 36-hour trailer workshop at the Hainan Island International Film Festival. Organisers drew on 210 personal stories and applications from 159 AI filmmaking teams to match writers with image makers for industry pitches.",
+      "china_scale": "The festival and its partners supplied computing capacity, equipment and technical guidance. This gave teams a common production deadline while leaving each team to decide how to tell its story.",
+      "global_impact": "A producer can now review a visual interpretation of a personal story early in development. That puts consent, screen credit and the storyteller’s ability to request changes on the agenda before a feature is financed.",
+      "monday_morning": "Review the agreement for one development trailer with its writer. Specify who approves changes to a person’s likeness or story and what happens to the footage if the pitch goes no further.",
+      "related_notes": "Sanya Daily’s on-site report includes a captioned photograph of teams working. Xinhua reported on the resulting trailers on December 14. Feature commissions and commercial returns are unverified."
+    }
+  },
+  {
     "id": "2026-12-15-jinhua-vocational-training-agents",
     "date": "2026-12-15",
     "day_number": 318,
