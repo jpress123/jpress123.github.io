@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-17-yulin-outpatient-coverage-review",
+    "date": "2026-12-17",
+    "day_number": 322,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Yulin Routes Flagged Outpatient Coverage Applications to Human Reviewers",
+    "title_cn": "玉林门慢认定试点将疑点申请转交人工复核",
+    "source_url": "https://gxylnews.com.cn/xwk/yl/197001/t19700122_981447.html",
+    "source_name": "Yulin Daily",
+    "tags": [
+      "outpatient coverage",
+      "human review",
+      "health insurance"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 4, Yulin Daily reported a city medical insurance bureau pilot for outpatient chronic-condition coverage. An AI agent compares supporting documents with eligibility rules across 38 conditions. Applications that pass go back to the original system automatically, while staff review flagged submissions.",
+      "china_scale": "The city encoded a shared set of eligibility and documentation rules covering eight insurance districts. Staff receive a reason for each referral, including missing information or a discrepancy with the diagnostic criteria.",
+      "global_impact": "Insurers can distinguish time spent checking a complete file from time an applicant waits for a human decision. The bureau reported under a minute for an automated check versus around five minutes manually, without reporting end-to-end waiting times or error rates.",
+      "monday_morning": "Sample automatic approvals and referrals separately. Ask how an applicant learns what is missing and who can correct an erroneous flag.",
+      "related_notes": "Yulin Daily interviewed the bureau on December 2. The outpatient module was in trial operation. Separate exceptional-case reimbursement statistics do not measure its results."
+    }
+  },
+  {
+    "id": "2026-12-17-retail-heating-operator-control",
+    "date": "2026-12-17",
+    "day_number": 321,
+    "category": "Climate & Sustainability",
+    "category_emoji": "🌱",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "Retail Energy Guide Gives Mall Operators Control Over AI Rollout",
+    "title_cn": "商场节能方案提出由值班人员分阶段授权AI控制",
+    "source_url": "https://www.ccagm.org.cn/hang-ye-dong-tai/members-info/10389.html",
+    "source_name": "China Commerce Association for General Merchandise",
+    "tags": [
+      "retail operations",
+      "energy measurement",
+      "heating controls"
+    ],
+    "related_signals": [],
+    "industry_lens": "consumer",
+    "content_type": "daily",
+    "body": {
+      "signal": "A December 9 industry article published by China's department store association describes how shopping centres can introduce AI heating and cooling controls. It calls for offline testing, then a period when staff approve recommendations, before granting automatic control in stages.",
+      "china_scale": "For stores that must stay open during a retrofit, the approach gives operators time to test alarms and manual takeover against tenant requirements. The article describes an unnamed northern mall where thermal imaging and revised heating schedules helped reduce reported seasonal heating costs from 26.5 to 20.2 yuan per square metre.",
+      "global_impact": "Retail owners buying energy services can specify how to compare bills across different weather and opening hours. The mall example covers several changes, so the contribution of AI alone remains unknown.",
+      "monday_morning": "Ask the facilities team and tenants to agree on comfort limits before signing a savings contract. Require a named person with authority to return equipment to manual operation.",
+      "related_notes": "Industry guidance and a reported case, not a mandate or an independent evaluation. Source includes an energy-monitoring illustration and case charts."
+    }
+  },
+  {
     "id": "2026-12-16-seres-airob-factory-inspection",
     "date": "2026-12-16",
     "day_number": 320,
