@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-18-film-archive-restoration-review",
+    "date": "2026-12-18",
+    "day_number": 323,
+    "category": "Deep Tech & Research",
+    "category_emoji": "🔬",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "China Film Archive Puts Restorers in Charge of AI Repairs",
+    "title_cn": "中国电影资料馆让修复师复核人工智能修复结果",
+    "source_url": "https://chinafilmnews.cn/Html/2026-12-16/22564.html",
+    "source_name": "China Film News",
+    "tags": [
+      "film restoration",
+      "archival practice",
+      "human review"
+    ],
+    "related_signals": [],
+    "industry_lens": "entertainment",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 11 the China Film Archive presented its in-house restoration software at the Hainan Island International Film Festival. Its team used the software for the automated repairs and most of the manual finishing on the 4K restoration of Song of Youth.",
+      "china_scale": "The archive brought twenty years of restoration experience to the design. Automatic repairs, manual retouching and comparison with reference material sit within the same workflow, which accepts DPX image sequences.",
+      "global_impact": "An archive commissioning restoration can ask to see exactly where a repair changed grain, colour or detail. The ability to inspect an edit against the source matters when the restored version becomes what future audiences see.",
+      "monday_morning": "Ask a conservator to compare a repaired shot with the surviving source. Record which changes they accepted or reversed and preserve the references behind that decision.",
+      "related_notes": "China Film News reported the December 11 presentation on December 16. It did not provide an independent fidelity assessment."
+    }
+  },
+  {
+    "id": "2026-12-18-changzhou-teacher-ai-course-design",
+    "date": "2026-12-18",
+    "day_number": 324,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "Changzhou Gives Teachers Practice Configuring AI Teaching Assistants",
+    "title_cn": "常州工学院为教师开设人工智能助教配置工作坊",
+    "source_url": "https://www.czu.cn/_t454/2026/1214/c6a181341/page.htm",
+    "source_name": "Changzhou Institute of Technology",
+    "tags": [
+      "faculty development",
+      "course design",
+      "teaching assistants"
+    ],
+    "related_signals": [],
+    "industry_lens": "education",
+    "content_type": "daily",
+    "body": {
+      "signal": "Changzhou Institute of Technology scheduled December 17 workshops on configuring AI teaching assistants with course materials and question banks. Its December 14 notice schedules a second level for December 24 covering assignment marking and analysis of student work.",
+      "china_scale": "The teaching development centre and Chaoxing offer each level twice, with 40 places per session. Teachers bring laptops and can earn training credit by completing the on-site work.",
+      "global_impact": "Training the person who writes the assessment also gives that person a way to test how an assistant handles a disputed answer. The published timetable establishes the training design. Attendance and effects on learning remain unknown.",
+      "monday_morning": "Give instructors one ambiguous answer from their own course and ask them to test the assistant against the rubric. Have them document who can correct feedback before a student sees it.",
+      "related_notes": "The source is a training notice. The advanced sessions were still upcoming on the scan date."
+    }
+  },
+  {
     "id": "2026-12-17-yulin-outpatient-coverage-review",
     "date": "2026-12-17",
     "day_number": 322,
