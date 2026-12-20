@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-20-chinaums-merchant-terminal-repairs",
+    "date": "2026-12-20",
+    "day_number": 325,
+    "category": "Platforms & Social",
+    "category_emoji": "🌐",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "China UMS Lets Merchants Report Terminal Faults by Voice",
+    "title_cn": "银联商务让商户用语音报修收款终端",
+    "source_url": "https://www.chinaums.com/xwzx/gsxw/202612/t20261215_48695.shtml",
+    "source_name": "China UMS",
+    "tags": [
+      "merchant acquiring",
+      "payment terminals",
+      "voice support"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 15, China UMS described a merchant service agent that accepts speech or text for tasks including point-of-sale repair requests, supply deliveries and payment-code generation.",
+      "china_scale": "The payments provider offers the agent through its app, merchant service platform and smart terminals. A shop can request help in the same service environment it uses to take payments.",
+      "global_impact": "Payment providers can measure the interval between a merchant reporting a fault and being able to take payments again. Completing a voice request tells them little about how long a shop loses sales.",
+      "monday_morning": "Follow a repair request from a spoken description through to a working terminal. Check whether staff can correct the description and find the person responsible for the repair.",
+      "related_notes": "Company account of an operating service. No merchant counts, resolution times or uptime figures were supplied."
+    }
+  },
+  {
+    "id": "2026-12-20-jd-health-pharmacy-assortment",
+    "date": "2026-12-20",
+    "day_number": 326,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "JD Health Brings AI Assortment Advice to Pharmacy Operators",
+    "title_cn": "京东健康推出面向药店选品的经营智能体",
+    "source_url": "https://www.ebrun.com/20261217/728797.shtml",
+    "source_name": "Ebrun",
+    "tags": [
+      "pharmacy operations",
+      "assortment planning",
+      "instant retail"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "At its December 15 retail conference in Beijing, JD Health presented Medwork for pharmacy operators. Ebrun reported that the agent supports product selection, operations and customer service.",
+      "china_scale": "JD Health already connects participating pharmacies with local delivery demand. The same platform can put assortment advice in front of those merchants, although its overall merchant count gives no measure of Medwork adoption.",
+      "global_impact": "A platform sees online orders while a pharmacist also sees requests across the counter. When the two point to different stocking decisions, the pharmacy needs a way to bring local evidence into the decision.",
+      "monday_morning": "Ask one pharmacy to compare the platform's assortment suggestions with a week of unfilled requests. Record which items staff would retain and who can override a recommendation.",
+      "related_notes": "This is the merchant-facing application. The source reports a conference announcement and gives no store-level outcomes."
+    }
+  },
+  {
     "id": "2026-12-18-film-archive-restoration-review",
     "date": "2026-12-18",
     "day_number": 323,

@@ -1,0 +1,5 @@
+China UMS describes its merchant agent in paragraph two of the project descriptions. The separate elderly dining wallet is a different project. https://www.chinaums.com/xwzx/gsxw/202612/t20261215_48695.shtml
+
+Ebrun's original conference reporting names the pharmacy operator audience, commercial functions and Beijing event date. Network size does not measure Medwork uptake. https://www.ebrun.com/20261217/728797.shtml
+
+Discovery included TechNode and its news archive, ChinAI and Recode China AI. Neither selected source was discovered through TechNode. Meituan restaurant operations overlapped an archived story and was held. December 13–19 archive industries: entertainment 3, consumer 2, mobility 2, health 2, education 2, finance 1. Latest six available working leads were entertainment, health, entertainment, health, finance and consumer (December 18 back to December 13). The payments lead follows entertainment and addresses the least represented website column. Original article preview image still requires visual confirmation before LinkedIn submission.
