@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-21-nanshan-commercial-pilot-routes",
+    "date": "2026-12-21",
+    "day_number": 327,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Nanshan Ties Driverless Pilot Applications to Evidence From Proposed Routes",
+    "title_cn": "南山无人商业化试点看拟运营路段实绩",
+    "source_url": "https://www.szns.gov.cn/sz/tzgg/content/post_13116247.html",
+    "source_name": "Nanshan District Science and Technology Innovation Bureau",
+    "tags": [
+      "driverless vehicles",
+      "route evidence",
+      "commercial pilots"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "Shenzhen’s Nanshan district accepted applications for its 2026 commercial connected-vehicle pilot from December 17 through December 20. Under its existing rules, one path for vehicles already qualified for driverless demonstration requires each vehicle to complete 240 hours or 1,000 kilometres of driverless demonstration on the proposed roads without an accident for which it was responsible.",
+      "china_scale": "The district uses the proposed service area as the unit of evidence. Its joint working group includes transport, traffic police, industry and technology officials.",
+      "global_impact": "A city commissioning a service can ask which part of a fleet’s track record comes from the exact streets its passengers will use. A total across several cities cannot answer that question on its own.",
+      "monday_morning": "Request the proposed route map and the demonstration record for each vehicle. Flag junctions or operating conditions that the record does not cover.",
+      "related_notes": "This was an application round under rules introduced in February 2025. The notice names no approved operators."
+    }
+  },
+  {
+    "id": "2026-12-21-jiangxi-livestream-ai-presenter-notices",
+    "date": "2026-12-21",
+    "day_number": 328,
+    "category": "Platforms & Social",
+    "category_emoji": "🌐",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Jiangxi Sets Continuous Disclosure for AI Livestream Presenters",
+    "title_cn": "江西要求直播间持续提示AI生成形象",
+    "source_url": "https://www.samr.gov.cn/xw/df/art/2026/art_ae4b58eb528847b28d881c9a605421f9.html",
+    "source_name": "China Market Regulation News",
+    "tags": [
+      "livestream shopping",
+      "AI disclosure",
+      "seller identity"
+    ],
+    "related_signals": [],
+    "industry_lens": "consumer",
+    "content_type": "daily",
+    "body": {
+      "signal": "Jiangxi’s livestream marketing guidance takes effect on December 25. Operators using AI-generated likenesses or video must give shoppers a prominent, continuous notice. The page must also identify the actual seller or provide a way to look up its details.",
+      "china_scale": "The guidance addresses platforms, merchants, livestream operators, hosts and their agencies. Platforms are to combine human and automated content review, while operators check seller credentials and product documentation before going live.",
+      "global_impact": "A shopper can join a sales pitch halfway through. A persistent notice lets that person assess the presenter while a visible seller record gives them somewhere to take a complaint.",
+      "monday_morning": "Join a test stream midway through a product demonstration on a small phone. Ask a shopper to identify the synthetic presenter and find the seller before checkout.",
+      "related_notes": "China Market Regulation News reported the provincial guidance on December 4. December 25 is its effective date."
+    }
+  },
+  {
     "id": "2026-12-20-chinaums-merchant-terminal-repairs",
     "date": "2026-12-20",
     "day_number": 325,
