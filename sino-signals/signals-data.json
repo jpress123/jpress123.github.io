@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-22-shitao-fabric-defect-tags",
+    "date": "2026-12-22",
+    "day_number": 329,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "weak",
+    "strength_emoji": "🟡",
+    "impact_score": 2,
+    "title_en": "Shitao Links Fabric Inspection to a Stop Before Cutting",
+    "title_cn": "狮涛用布边标签联动验布与铺布",
+    "source_url": "https://www.cet.com.cn/cms/show-10684736.html",
+    "source_name": "China Economic News Network (advertiser-supplied report)",
+    "tags": [
+      "garment production",
+      "fabric inspection",
+      "machine vision"
+    ],
+    "related_signals": [],
+    "industry_lens": "consumer",
+    "content_type": "daily",
+    "body": {
+      "signal": "A December 14 commercial report describes an AI fabric inspection machine from Xiamen Shitao and its software partner. It marks suspected defects at the fabric edge so a linked spreading machine can stop at that spot and wait for a worker.",
+      "china_scale": "Shitao makes equipment for successive steps in garment production. A physical tag carries the inspection result from one machine to the next as the roll moves toward cutting.",
+      "global_impact": "A fabric mill and its customer can disagree about what counts as a defect in a finished garment. Stopping before cutting leaves time to decide whether to work around a mark or accept the cloth.",
+      "monday_morning": "Run a patterned roll through inspection and spreading. Ask operators to record missed defects and unnecessary stops before estimating savings.",
+      "related_notes": "Advertiser-supplied description of a product configuration. No independent plant performance data or installation count for this configuration."
+    }
+  },
+  {
+    "id": "2026-12-22-peking-university-evidence-maze",
+    "date": "2026-12-22",
+    "day_number": 330,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "Peking University Teachers Turn Search Errors Into a Classroom Game",
+    "title_cn": "北大教师将检索式纠错做成迷宫教学游戏",
+    "source_url": "https://news.pku.edu.cn/info/7921/3346991.htm",
+    "source_name": "Peking University News",
+    "tags": [
+      "learning design",
+      "information literacy",
+      "teacher authorship"
+    ],
+    "related_signals": [],
+    "industry_lens": "education",
+    "content_type": "daily",
+    "body": {
+      "signal": "Peking University reported that 47 teachers attended workshops held on December 4 and 8. Participants used AI tools to build teaching resources, including Evidence Maze, a game in which correcting a literature search query unlocks a door.",
+      "china_scale": "The provost’s office and a learning sciences laboratory organised the workshops, with model access supplied by the computing centre. Participants brought materials from their own classes.",
+      "global_impact": "A lecturer can turn a recurring student error into an exercise designed around that particular decision. Whether learners can repeat the reasoning outside the game remains an open question.",
+      "monday_morning": "Give students a fresh search query after the game. Ask them to explain which change improves the search and what relevant evidence the original query might miss.",
+      "related_notes": "The university documented prototypes and planned classroom trials. No measured learning gains were reported."
+    }
+  },
+  {
     "id": "2026-12-21-nanshan-commercial-pilot-routes",
     "date": "2026-12-21",
     "day_number": 327,
