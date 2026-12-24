@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-24-guangxi-freight-power-dispatch",
+    "date": "2026-12-24",
+    "day_number": 331,
+    "category": "Climate & Sustainability",
+    "category_emoji": "🌱",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Gezhouba Gives Freight Corridor Operators the Final Call on Battery Dispatch",
+    "title_cn": "葛洲坝让货运走廊运营人员确认储能调度",
+    "source_url": "https://www.chinanews.com/cj/2026/12-12/10747418.shtml",
+    "source_name": "China News Service",
+    "tags": [
+      "electric freight",
+      "energy storage",
+      "human oversight"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "China News Service reported on December 12 that Gezhouba had released an AI system for planned use on Guangxi’s Hengxian–Qinzhou Port expressway. It compares roadside solar output with demand and recommends when batteries should charge or discharge. A human operator confirms the recommendation before execution.",
+      "china_scale": "The project puts roadside generation, storage and truck charging along one freight route. Its independently operated sites give dispatchers a practical reason to compare conditions across the corridor.",
+      "global_impact": "A fleet needs electricity when its trucks arrive, even if selling stored power earlier would have earned more. Operators designing charging corridors have to decide who can reserve that power.",
+      "monday_morning": "Ask a dispatcher to replay a busy shift against the proposed battery schedule. Record where truck arrivals would have changed the decision and whether the dispatcher could intervene in time.",
+      "related_notes": "Announced application. The report provides no measured corridor-wide savings."
+    }
+  },
+  {
+    "id": "2026-12-24-waterdrop-critical-illness-pricing",
+    "date": "2026-12-24",
+    "day_number": 332,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "strong",
+    "strength_emoji": "🔴",
+    "impact_score": 3,
+    "title_en": "Waterdrop Uses Claims Data to Price Cover Without Health Declarations",
+    "title_cn": "水滴保用理赔数据为免健康告知重疾险定价",
+    "source_url": "https://www.baoxianguancha.com/index.php/content-37-8579-1.html",
+    "source_name": "Baoguan (保观)",
+    "tags": [
+      "insurance pricing",
+      "critical illness cover",
+      "reinsurance"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 21, Baoguan reported that Waterdrop had launched a Guofu Life critical illness policy with five years of guaranteed renewal and no health declaration. Waterdrop described using AI to review claims patterns and working with a reinsurer to rebuild the pricing model. Five specified categories of pre-existing conditions remain excluded.",
+      "china_scale": "Waterdrop distributes the policy, Guofu Life underwrites it and a reinsurer participated in pricing. This division of work lets the partners use past claims to design a product before any individual applies.",
+      "global_impact": "For other insurers, dropping a health questionnaire changes where customers encounter coverage limits. A customer may learn more from a clearly explained exclusion than from a shorter application.",
+      "monday_morning": "Give applicants two example claims and ask which they expect the policy to pay. Compare their answers with the contract before changing the enrollment form.",
+      "related_notes": "Waterdrop’s public disclosure lists the product and carrier. The pricing account comes from trade reporting. Claims outcomes for this product are unavailable."
+    }
+  },
+  {
     "id": "2026-12-22-shitao-fabric-defect-tags",
     "date": "2026-12-22",
     "day_number": 329,
