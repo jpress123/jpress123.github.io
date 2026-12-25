@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-25-hainan-retinal-camera-retakes",
+    "date": "2026-12-25",
+    "day_number": 333,
+    "category": "Deep Tech & Research",
+    "category_emoji": "🔬",
+    "signal_strength": "weak",
+    "strength_emoji": "🟡",
+    "impact_score": 2,
+    "title_en": "Hainan Students Help Clinic Staff Spot Unusable Retinal Photos",
+    "title_cn": "海南医学生用AI提示基层医护补拍眼底照片",
+    "source_url": "https://muhn.edu.cn/info/4461/166232.htm",
+    "source_name": "Hainan Daily, republished by Hainan Medical University",
+    "tags": [
+      "retinal imaging",
+      "rural clinics",
+      "offline AI"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "Hainan Daily reported on December 18 that medical students had developed software for portable retinal cameras after visiting township clinics. It checks whether the camera has captured a usable view and prompts staff to retake a poor image while the patient is present. The check can run offline.",
+      "china_scale": "Township clinics in Hainan already have portable cameras and can send images to specialists. Adding feedback at capture targets a problem the team observed among older patients who found it difficult to hold their gaze.",
+      "global_impact": "A remote reading service depends on the image that reaches the specialist. A clinic evaluating this design could measure repeat visits and the proportion of images specialists can read on first submission.",
+      "monday_morning": "Ask clinic staff to show where an unreadable image first gets flagged. Count how often the patient has already left by then.",
+      "related_notes": "Student prototype. The report provides no prospective clinical validation or measured change in repeat visits."
+    }
+  },
+  {
+    "id": "2026-12-25-anuttacon-stella-service-closure",
+    "date": "2026-12-25",
+    "day_number": 334,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "strong",
+    "strength_emoji": "🔴",
+    "impact_score": 3,
+    "title_en": "Anuttacon Offers Refunds as Its AI Astronaut Goes Offline",
+    "title_cn": "星之低语服务终止，开发商开放退款申请",
+    "source_url": "https://steamcommunity.com/app/3730100/announcements/",
+    "source_name": "Anuttacon via Steam",
+    "tags": [
+      "interactive narrative",
+      "AI characters",
+      "game preservation"
+    ],
+    "related_signals": [],
+    "industry_lens": "entertainment",
+    "content_type": "daily",
+    "body": {
+      "signal": "Anuttacon set December 24 at midnight Shanghai time as the shutdown time for Whispers from the Star, reversing an earlier statement that the game would stay available. Its December 15 Steam notice offered verified purchasers a full refund on request through February 23, 2027.",
+      "china_scale": "Founded by miHoYo co-founder Cai Haoyu, Anuttacon built the game around conversations with Stella, a stranded astronaut. Players could use their own words in text, voice or video, making access to the character dependent on the studio continuing to run the service.",
+      "global_impact": "A refund can settle the purchase price. For narrative designers, a different question is whether a player can preserve the conversations that made their version of a story distinctive.",
+      "monday_morning": "Before selling an AI character, show a player what they would retain if the service closed tomorrow. Give the support team the same explanation before it has to answer refund requests.",
+      "related_notes": "The studio cited a change in company policy. Its notice gives no financial explanation for closure."
+    }
+  },
+  {
     "id": "2026-12-24-guangxi-freight-power-dispatch",
     "date": "2026-12-24",
     "day_number": 331,
