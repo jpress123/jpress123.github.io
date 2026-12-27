@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-27-xpeng-yoyo-public-booking",
+    "date": "2026-12-27",
+    "day_number": 335,
+    "category": "Platforms & Social",
+    "category_emoji": "🌐",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "XPENG Opens Guangzhou Robotaxi Bookings Through WeChat",
+    "title_cn": "小鹏在广州开放微信小程序预约自动驾驶出行",
+    "source_url": "https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeyiae1047253.shtml",
+    "source_name": "Sina Tech",
+    "tags": [
+      "robotaxi",
+      "WeChat",
+      "passenger access"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 22, XPENG opened its YOYO robotaxi service to public bookings in parts of Guangzhou’s Tianhe and Huangpu districts through a WeChat mini-program. XPENG reported over 10,000 rides by more than 5,000 internal testers before opening bookings.",
+      "china_scale": "A passenger can start inside WeChat and check whether the service covers the trip. The geographic limit matters even where the booking interface is widely available.",
+      "global_impact": "For a city evaluating automated transport, the number of people who can open an app tells little about which journeys it serves. Measuring requests outside the service boundary would reveal a different picture of demand.",
+      "monday_morning": "Plot rejected origins and destinations alongside completed rides. Ask which neighbourhoods would gain the most useful connections from the next expansion.",
+      "related_notes": "The October demonstration approval provided for a safety operator in the driver’s seat. Internal test rides are not public ridership figures."
+    }
+  },
+  {
+    "id": "2026-12-27-peihua-textbook-teaching-agents",
+    "date": "2026-12-27",
+    "day_number": 336,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "weak",
+    "strength_emoji": "🟡",
+    "impact_score": 2,
+    "title_en": "Peihua Teachers Build Assistants Around Their Own Course Textbooks",
+    "title_cn": "西安培华学院教师用本课教材搭建教学智能体",
+    "source_url": "https://www.peihua.edu.cn/dwjsgzb/info/1072/11713.htm",
+    "source_name": "Xi’an Peihua University",
+    "tags": [
+      "course design",
+      "textbook grounding",
+      "teacher training"
+    ],
+    "related_signals": [],
+    "industry_lens": "education",
+    "content_type": "daily",
+    "body": {
+      "signal": "In a December 10–12 workshop, teachers at Xi’an Peihua University practised building course assistants using electronic textbooks as their knowledge base. The exercises included configuring answers to rely on the textbook and generating tests at different levels.",
+      "china_scale": "The university combined its teaching development, academic administration and engineering teams with an external course-design partner. Teachers received templates and source materials to reuse in their own courses.",
+      "global_impact": "A teacher who selects an assistant’s reference text also chooses what the assistant can reasonably answer. That creates a practical opportunity to teach students how to recognise questions outside a source’s scope.",
+      "monday_morning": "Give a course assistant a question the assigned text leaves unresolved. Have the instructor check whether the response acknowledges the gap and points the student toward help.",
+      "related_notes": "Workshop description. The university reports no comparison of student learning outcomes."
+    }
+  },
+  {
     "id": "2026-12-25-hainan-retinal-camera-retakes",
     "date": "2026-12-25",
     "day_number": 333,
