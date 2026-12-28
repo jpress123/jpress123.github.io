@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-28-china-life-human-review",
+    "date": "2026-12-28",
+    "day_number": 337,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "China Life Reserves Human Review for High-Risk Insurance Decisions",
+    "title_cn": "中国人寿在高风险保险业务环节保留人工复核",
+    "source_url": "https://app.xinhuanet.com/news/article.html?articleId=20261210f68df329fd8543849a731b25c9c2928b",
+    "source_name": "Xinhuanet client",
+    "tags": [
+      "claims handling",
+      "human review",
+      "insurance operations"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "At a December technology briefing, China Life described how it uses AI to flag risks in underwriting, claims and payments while retaining human review and intervention at high-risk steps. The insurer reported that more than 75% of claims were handled digitally in the first eleven months of 2026.",
+      "china_scale": "One insurer oversees several decisions that affect the same policyholder, from application to payout. Its stated governance approach calls for traceable data and decisions that staff can explain and audit.",
+      "global_impact": "A fast average settlement time can coexist with long waits for disputed claims. Insurers evaluating similar systems can examine what happens after a case reaches a reviewer, including how customers learn who owns the decision.",
+      "monday_morning": "Trace a disputed claim from the first automated flag to the final explanation. Ask the reviewer what evidence they can see and whether they can change the outcome.",
+      "related_notes": "Company-reported figures. Digital handling includes cases that involve people. The briefing did not quantify reversals or publish its risk thresholds."
+    }
+  },
+  {
+    "id": "2026-12-28-geely-ces-charging-robot",
+    "date": "2026-12-28",
+    "day_number": 338,
+    "category": "Robotics & Embodied AI",
+    "category_emoji": "🤖",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 2,
+    "title_en": "Geely Adds a Charging Robot to Its CES Exhibit",
+    "title_cn": "吉利将携充电机器人亮相消费电子展",
+    "source_url": "https://www.nbd.com.cn/articles/2026-12-25/4687284.html",
+    "source_name": "National Business Daily",
+    "tags": [
+      "electric vehicles",
+      "charging robots",
+      "charging access"
+    ],
+    "related_signals": [],
+    "industry_lens": "automotive",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 25, Geely announced plans to exhibit a charging robot at CES 2027 alongside its electric drive and battery technologies. The announced vehicle lineup includes models from its Zeekr and Galaxy brands.",
+      "china_scale": "Geely can present charging equipment and vehicles from two brands in one exhibit. That gives station operators an opportunity to ask which vehicles and charging layouts the equipment can serve.",
+      "global_impact": "For a driver who finds a charging cable difficult to handle, the important test is whether an entire visit is manageable. Station operators would also need a way to provide assistance when the robot cannot complete a session.",
+      "monday_morning": "Ask for a demonstration with a vehicle parked off centre and a driver who cannot handle the connector. Record who can stop the procedure and how assistance arrives.",
+      "related_notes": "Exhibition announcement only. Compatibility, field deployment and session completion rates were not established."
+    }
+  },
+  {
     "id": "2026-12-27-xpeng-yoyo-public-booking",
     "date": "2026-12-27",
     "day_number": 335,
