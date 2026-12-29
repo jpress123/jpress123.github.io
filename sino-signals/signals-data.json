@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-29-tianqing-production-planning",
+    "date": "2026-12-29",
+    "day_number": 339,
+    "category": "Intelligent Production",
+    "category_emoji": "🏭",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 4,
+    "title_en": "Chia Tai Tianqing Halves Planning Time at One Drug Factory",
+    "title_cn": "正大天晴单厂区月度生产计划编制时间减半",
+    "source_url": "https://www.zgjssw.gov.cn/yaowen/202612/t20261228_8602280.shtml",
+    "source_name": "Xinhua Daily (via Jiangsu provincial news portal)",
+    "tags": [
+      "production planning",
+      "quality records",
+      "supply risk"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "At Chia Tai Tianqing, AI flags supply risks and proposes changes to drug production plans. Staff verify the proposals and organise implementation. A December 28 factory report puts monthly planning time at one site at three days, down from six.",
+      "china_scale": "Sales, stock, materials and production teams now plan against common rules. The manufacturer pairs people who know medicines with colleagues who specialise in data.",
+      "global_impact": "A planning team can save time while still giving the person closest to a shortage authority to challenge a proposed substitution. That distinction matters wherever schedules compete with quality requirements.",
+      "monday_morning": "Follow a proposed schedule change through purchasing, production and quality review. Ask which team can reject it and what evidence that team receives.",
+      "related_notes": "The timings come from a reported factory visit. They describe planning work at one site, not drug production times or patient outcomes."
+    }
+  },
+  {
+    "id": "2026-12-29-jinling-teacher-agents",
+    "date": "2026-12-29",
+    "day_number": 340,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Jinling Teachers Share AI Tools Built for Their Own Courses",
+    "title_cn": "金陵科技学院教师展示自主开发的课程教学智能体",
+    "source_url": "https://www.jit.edu.cn/info/1003/162873.htm",
+    "source_name": "Jinling Institute of Technology, Academic Affairs Office",
+    "tags": [
+      "course design",
+      "teacher authorship",
+      "formative feedback"
+    ],
+    "related_signals": [],
+    "industry_lens": "education",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 24, Jinling Institute of Technology brought faculty together to demonstrate course tools from its first teaching-agent competition. The institute recognised 22 projects, with entries addressing tasks including practice feedback and lesson preparation.",
+      "china_scale": "Winning teachers demonstrated their work to colleagues from across the institute. Pairing peer demonstrations with practical training gives other departments a way to examine a tool before adapting it for another course.",
+      "global_impact": "Faculty who design a feedback tool can show colleagues which student difficulties prompted it. Another instructor still needs to test whether the same feedback makes sense for a different assignment.",
+      "monday_morning": "Ask a teacher to bring an assignment, an anonymised student response and the feedback their tool suggests. Invite another teacher to identify where a conversation with the student would be more helpful.",
+      "related_notes": "The university documents awards and demonstrations. It supplies no comparative learning outcomes or campus-wide adoption figures."
+    }
+  },
+  {
     "id": "2026-12-28-china-life-human-review",
     "date": "2026-12-28",
     "day_number": 337,
