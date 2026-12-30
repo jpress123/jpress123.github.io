@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026-12-30-shanghai-fabric-library",
+    "date": "2026-12-30",
+    "day_number": 341,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 4,
+    "title_en": "Shanghai Puts Fabric Swatches Beside Their Digital Doubles",
+    "title_cn": "上海时尚展将实体面料与数字面料并列展示",
+    "source_url": "https://www.shobserver.com/sgh/detail?id=4119260",
+    "source_name": "Shangguan News (Jing’an district report)",
+    "tags": [
+      "fabric libraries",
+      "apparel design",
+      "digital sampling"
+    ],
+    "related_signals": [],
+    "industry_lens": "consumer",
+    "content_type": "daily",
+    "body": {
+      "signal": "At Shanghai’s December 22 Fashion, Recoded exhibition, WWD China and fabric suppliers displayed physical textiles beside their digital counterparts. Style3D presented its use of AI and 3D design to take sketches towards finished garments.",
+      "china_scale": "Six exhibition stations followed the decisions involved in making and presenting a garment. Suppliers and designers could compare what software represented with material they could handle.",
+      "global_impact": "A brand evaluating digital samples can ask a cutter and a fabric buyer to compare the same swatch. Differences in their judgments reveal which decisions still need a physical fitting.",
+      "monday_morning": "Bring a digital sample and its physical counterpart to the next buying meeting. Ask the patternmaker which decision they would trust to the screen and where they would insist on testing the cloth.",
+      "related_notes": "The exhibition demonstrated a workflow. The reports give no measured reduction in sampling waste or evidence of adoption across brands."
+    }
+  },
+  {
+    "id": "2026-12-30-huayi-detective-dee-agreement",
+    "date": "2026-12-30",
+    "day_number": 342,
+    "category": "Creative & Culture",
+    "category_emoji": "🎨",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Huayi Assigns Creative Control for a Detective Dee AI Film",
+    "title_cn": "华谊披露狄仁杰AI电影项目分工",
+    "source_url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225741922.PDF",
+    "source_name": "Huayi Brothers Media, board disclosure via CNINFO",
+    "tags": [
+      "film production",
+      "franchise rights",
+      "content review"
+    ],
+    "related_signals": [],
+    "industry_lens": "entertainment",
+    "content_type": "daily",
+    "body": {
+      "signal": "Huayi Brothers disclosed a three-party agreement on December 23 for a proposed AI film based on Detective Dee. Its film subsidiary takes responsibility for licensing and content review, while Zhang Hansheng handles creative production and delivery and Beijing Wajinke supplies tools, computing resources and distribution-channel support.",
+      "china_scale": "An existing film franchise gives the partners a specific story world and a rights holder to answer editorial questions. The agreement sets an expected total investment of RMB 15–20 million.",
+      "global_impact": "A studio can assign responsibility for story approval independently of the company supplying computing capacity. The practical test comes when a scene is technically deliverable but the rights holder wants it changed.",
+      "monday_morning": "Ask who can reject a generated scene, who funds the revision and whose approval allows distribution. Put the answers in the production brief before commissioning the first sequence.",
+      "related_notes": "The filing describes a three-month agreement and contemplates a subsequent production contract. It establishes neither completed production nor a release date."
+    }
+  },
+  {
     "id": "2026-12-29-tianqing-production-planning",
     "date": "2026-12-29",
     "day_number": 339,
