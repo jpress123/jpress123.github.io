@@ -1,5 +1,63 @@
 [
   {
+    "id": "2027-01-01-shenzhen-vascular-robot",
+    "date": "2027-01-01",
+    "day_number": 343,
+    "category": "Deep Tech & Research",
+    "category_emoji": "🔬",
+    "signal_strength": "weak",
+    "strength_emoji": "🟡",
+    "impact_score": 4,
+    "title_en": "Shenzhen Tests a Vascular Robot With the Surgeon in Control",
+    "title_cn": "深圳开展血管介入机器人首例人体可行性研究",
+    "source_url": "https://news.nankai.edu.cn/mtnk/system/2026/12/26/030076077.shtml",
+    "source_name": "Phoenix Shenzhen, republished by Nankai University",
+    "tags": [
+      "vascular intervention",
+      "image guidance",
+      "clinical feasibility"
+    ],
+    "related_signals": [],
+    "industry_lens": "pharma",
+    "content_type": "daily",
+    "body": {
+      "signal": "Shenzhen University’s affiliated South China Hospital reported the first human feasibility procedure for a vascular robot developed with Nankai University’s Shenzhen institute and a medical-device company. The system aligns preoperative scans with live imaging to suggest a route, while a physician controls instruments from a shielded console.",
+      "china_scale": "The hospital team led clinical evaluation and the engineers designed the navigation and control system. Their next proposed step is evaluation across centres, where clinical teams would have to reproduce the workflow.",
+      "global_impact": "A hospital comparing surgical systems can assess what clinicians see when they question the suggested path. The option to take over has practical value only if the whole team can recognise and manage that transition.",
+      "monday_morning": "Ask a clinician to demonstrate a handover during a simulated disagreement with the navigation display. Observe what the operator and bedside team each need to know.",
+      "related_notes": "December 25 reporting, republished December 26. One feasibility procedure establishes neither comparative safety nor improved patient outcomes."
+    }
+  },
+  {
+    "id": "2027-01-01-gansu-bank-fraud-handoff",
+    "date": "2027-01-01",
+    "day_number": 344,
+    "category": "Policy & Governance",
+    "category_emoji": "🏛️",
+    "signal_strength": "emerging",
+    "strength_emoji": "🟠",
+    "impact_score": 3,
+    "title_en": "Gansu Bank Links a Fraud Alert to a Police Visit",
+    "title_cn": "甘肃银行将风险预警与警方上门劝阻联动",
+    "source_url": "https://www.gsjb.com/system/2026/12/29/031480685.shtml",
+    "source_name": "Gansu Economic Daily (account supplied by Bank of Gansu)",
+    "tags": [
+      "fraud monitoring",
+      "payment holds",
+      "customer protection"
+    ],
+    "related_signals": [],
+    "industry_lens": "financial services",
+    "content_type": "daily",
+    "body": {
+      "signal": "On December 21, Bank of Gansu’s monitoring system flagged unusual mobile banking activity, paused payments and alerted provincial and municipal anti-fraud centres. Lanzhou police visited the customer and extended the hold to accounts beyond the bank, according to the bank’s December 29 account.",
+      "china_scale": "The process gives a bank and local police different jobs. The bank can restrict its own payment channels while police can coordinate action across institutions and contact the customer in person.",
+      "global_impact": "A fraud alert can arrive while a customer is still under pressure. Banks designing an intervention need to decide both how to reach that person independently and how a legitimate customer can regain access.",
+      "monday_morning": "Trace one alert from the initial payment hold to the person who can lift it. Ask how a customer can reach that person when their usual phone channel is compromised.",
+      "related_notes": "The bank reports that more than RMB 4.5 million was protected. The report describes risk models but does not disclose their architecture, false-positive rate or hold duration."
+    }
+  },
+  {
     "id": "2026-12-30-shanghai-fabric-library",
     "date": "2026-12-30",
     "day_number": 341,
